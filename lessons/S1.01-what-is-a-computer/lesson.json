@@ -1,0 +1,59 @@
+{
+ "level": 1,
+ "lesson": 1,
+ "format": "short",
+ "title": "Why Your Computer Isn't Clever #shorts",
+ "description": "Tell a robot to \"put the jam on the bread\" and see what happens. Computers do exactly what you say, not what you mean.\n\nLesson 1 of Zero to PhD, a computer course from the very beginning.\n\n#shorts #computerscience #programming #learncomputers",
+ "tags": [
+  "computer science",
+  "programming for beginners",
+  "what is a program",
+  "learn computers",
+  "zero to phd"
+ ],
+ "status": "ready",
+ "lines": [
+  {
+   "id": "q1",
+   "text": "You ask a robot to make a jam sandwich.",
+   "pause": 0.2
+  },
+  {
+   "id": "q2",
+   "text": "You say: put the jam on the bread.",
+   "pause": 0.3
+  },
+  {
+   "id": "q3",
+   "text": "So it puts the whole jar on the bread.",
+   "pause": 0.45
+  },
+  {
+   "id": "q4",
+   "text": "It isn't broken. It did exactly what you said, not what you meant.",
+   "pause": 0.5
+  },
+  {
+   "id": "q5",
+   "text": "Every computer works like this. It follows instructions, one step at a time.",
+   "pause": 0.4
+  },
+  {
+   "id": "q6",
+   "text": "So be exact. Open the jar. Dip the knife. Spread the jam.",
+   "pause": 0.35
+  },
+  {
+   "id": "q7",
+   "text": "Now you get a sandwich. And you just wrote your first program.",
+   "pause": 0.45
+  },
+  {
+   "id": "q8",
+   "text": "Learn computers from zero, one lesson at a time.",
+   "pause": 0.2
+  }
+ ],
+ "tail": 1.0,
+ "publish_at": "private"
+}

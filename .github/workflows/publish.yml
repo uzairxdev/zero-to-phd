@@ -1,0 +1,46 @@
+name: Build and publish lessons
+on:
+  push:
+    branches: [main]
+    paths: ["lessons/**"]
+  workflow_dispatch:
+    inputs:
+      retry:
+        description: "Also retry failed lessons"
+        type: boolean
+        default: true
+concurrency: {group: publish, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/cache@v4
+        with: {path: models, key: kokoro-v1.0}
+      - name: Tools and voice model
+        run: bash tools/setup.sh
+      - name: Build and upload
+        env:
+          YT_TOKEN_ZEROTOPHD: ${{ secrets.YT_TOKEN_ZEROTOPHD }}
+          RETRY: ${{ github.event.inputs.retry || 'false' }}
+        run: python3 tools/ci.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: videos
+          path: |
+            out/*/final.mp4
+            out/*/thumb.jpg
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Save the record
+        if: always()
+        run: |
+          git config user.name "zero-to-phd-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lessons; [ -f uploads.log ] && git add uploads.log; git diff --cached --quiet && exit 0
+          git commit -qm "Record build and upload results [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
