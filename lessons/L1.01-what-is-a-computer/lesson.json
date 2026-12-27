@@ -677,7 +677,7 @@
   },
   {
    "id": "j5",
-   "text": "So here is what a computer can't do. It can't know what you really meant. And if you give it wrong information, it will give you a wrong answer, very quickly.",
+   "text": "So here is what a computer can't do. It can't know what you really meant. And when the information is wrong, the answer will be a wrong answer too. It just arrives very quickly.",
    "pause": 2.9
   },
   {
@@ -882,5 +882,8 @@
    "Recap"
   ]
  ],
- "tail": 1.6
+ "tail": 1.6,
+ "speak_only": [
+  "j5"
+ ]
 }
