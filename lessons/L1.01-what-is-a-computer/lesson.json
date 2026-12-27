@@ -13,7 +13,7 @@
   "computer science basics",
   "zero to phd"
  ],
- "status": "draft",
+ "status": "ready",
  "lines": [
   {
    "id": "h1",
@@ -267,7 +267,7 @@
   },
   {
    "id": "b5",
-   "text": "One zero, or one one, is called a bit. Eight bits together are called a byte.",
+   "text": "A single zero, or a single one, is called a bit. Eight bits together are called a byte.",
    "pause": 0.82
   },
   {

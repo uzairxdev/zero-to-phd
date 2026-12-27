@@ -40,8 +40,9 @@ YouTube channel **Zero to PhD** (@ZeroToPhD, `UCKsTUwkFS5TnF_tuR2YveWw`): a comp
 
 ## Every lesson must pass, before "ready"
 1. Open `stills.jpg` and look at every frame: no overlaps, nothing cut off, nothing empty for more than a second, no wrong facts in the drawings.
-2. `python3 kit/build.py <lesson>` finishes without CHECK FAILED.
-3. `python3 tools/check_voice.py <lesson>`: only spelling/number differences.
+2. `python3 tools/check_blank.py <lesson>` prints "no empty moments" (stills miss gaps between lines: lesson 1 first had 24 empty stretches of 1-6 s). Start each scene with its title or first drawing at the line's start, and show waiting cards or outlines for things that are named later.
+3. `python3 kit/build.py <lesson>` finishes without CHECK FAILED.
+4. `python3 tools/check_voice.py <lesson>`: only spelling/number differences.
 If something still fails after 3 tries, leave it as `"status": "draft"`, push, and say what is wrong.
 
 Never print or commit YT_TOKEN_ZEROTOPHD. Never change `upload_youtube.py`'s channel check.
