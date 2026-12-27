@@ -1,0 +1,16 @@
+name: Voice speed test
+on: {push: {paths: ["tools/bench.py"]}}
+permissions: {contents: write}
+jobs:
+  b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: nproc; free -g; mkdir -p models; bash tools/setup_voice.sh
+      - run: |
+          .venv-voice/bin/python tools/bench.py $(nproc) a 2>&1 | grep -v Sampling
+          (.venv-voice/bin/python tools/bench.py 1 b & .venv-voice/bin/python tools/bench.py 1 c & wait) 2>&1 | grep -E "BENCH|Error"
+          cd /tmp/s && git init -q -b turbo && git add . && git -c user.name=bot -c user.email=b@users.noreply.github.com commit -qm t && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" turbo
