@@ -7,6 +7,7 @@ YouTube channel **Zero to PhD** (@ZeroToPhD, `UCKsTUwkFS5TnF_tuR2YveWw`): a comp
 - A lesson = `lesson.json` (title, description, tags, spoken `lines`, `status`, `publish_at`) + `scene.js` (drawing code using `kit/kit.js`).
 - `python3 kit/build.py <lesson> --stills auto` draws a contact sheet; without `--stills` it builds `out/<lesson>/final.mp4`.
 - Pushing a lesson with `"status": "ready"` to `main` makes GitHub Actions build and upload it. Never upload from a session.
+- **Every upload is scheduled** (Uzair, 2026-12-27: he has no time to make videos public by hand). Leave `publish_at` out: `tools/slot.py` picks the next free slot, long 10:00 and Short 16:00 New York time (20:00 and 02:00 in Pakistan in winter, one hour earlier in US summer time). Use `"private"` only when Uzair asks for a private test. Once YouTube Studio shows when this channel's viewers are online, change the hours there to match.
 - Model to copy for quality: `lessons/L1.01-what-is-a-computer` and `lessons/S1.01-what-is-a-computer`.
 
 ## Voice
