@@ -34,7 +34,7 @@ YouTube channel **Zero to PhD** (@ZeroToPhD, `UCKsTUwkFS5TnF_tuR2YveWw`): a comp
 - Title: curiosity first, under 60 characters, true to the video. No "Lesson N" or "Complete Guide"; the lesson number goes in the description.
 - The video must answer the thumbnail's question early.
 - Description: first two lines are the hook plus the words people search for, then chapters, then "Zero to PhD, Level X, Lesson Y" and the next lesson.
-- **Lesson L1.01, before it is set to "ready":** title "There's a Computer Hiding in Your Washing Machine", thumbnail `TH.wash()`. L1.08 uses `TH.ram()`, title "Why Your Computer Forgets Everything When It Turns Off". L1.15 uses `TH.power()`, title "You Press the Power Button. Then What?".
+- **Lesson L1.01, before it is set to "ready":** title "What Is a Computer? Explained From Zero" (Uzair asked for "What is a computer" in the title on 2026-12-27), thumbnail `TH.wash()`. L1.08 uses `TH.ram()`, title "Why Your Computer Forgets Everything When It Turns Off". L1.15 uses `TH.power()`, title "You Press the Power Button. Then What?".
 - Custom thumbnails and videos over 15 minutes need the channel's phone verification (YouTube Studio, Settings, Channel, Feature eligibility, Intermediate features). Check with Uzair that it is done before the first long upload.
 
 ## Every lesson must pass, before "ready"
