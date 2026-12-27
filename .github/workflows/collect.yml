@@ -1,0 +1,15 @@
+# Repairs: joins the voices of earlier runs (tools/collect.txt, one run id per line, later ones win) on the branch "samples".
+name: Collect voices
+on: {push: {branches: [main], paths: ["tools/collect.txt"]}}
+permissions: {contents: write, actions: read}
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          mkdir /tmp/s
+          for r in $(cat tools/collect.txt); do rm -rf /tmp/a; gh run download $r -p "voice-*" -D /tmp/a; for d in /tmp/a/voice-*; do cp -r $d/. /tmp/s/; done; done
+          cd /tmp/s && find . -name "*.flac" | wc -l && git init -q -b samples && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "Voices"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" samples
