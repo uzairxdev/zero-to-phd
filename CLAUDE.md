@@ -10,15 +10,17 @@ YouTube channel **Zero to PhD** (@ZeroToPhD, `UCKsTUwkFS5TnF_tuR2YveWw`): a comp
 - Model to copy for quality: `lessons/L1.01-what-is-a-computer` and `lessons/S1.01-what-is-a-computer`.
 
 ## Voice
-- The published voice is Chatterbox, made on GitHub Actions (`VOICE=natural`), which checks every line with Whisper. `voice/narrator.wav` is Uzair's own voice, recorded and given by him for this channel. Never use anyone else's voice there.
+- Uzair approved the voice on 2026-12-27; keep it. It is Chatterbox Turbo speaking as `voice/approved.wav`, made on GitHub Actions and shared over several machines, with Whisper checking every line. If Uzair ever records himself, that goes in `voice/narrator.wav`. Never use another real person's voice.
+- `"status": "preview"` only speaks: the voices land on the branch `samples`. To build with them here: `git fetch origin samples; git archive FETCH_HEAD | tar x -C spoken`, then `VOICE=natural python3 kit/build.py <lesson>`. Repair single lines with `"speak_only": ["id"]` and join runs with `tools/collect.txt`.
 - Sessions build with a quick draft voice, so exact times differ from the published video: always sync with `S(...)`, never with fixed seconds, and keep Shorts under 50 s in draft.
 - Uzair wants the music quiet: keep the voice at least 20 dB above it (build.py prints this).
 
 ## Teaching
-- One idea per lesson. Open with a question a beginner would ask. One everyday comparison, then the correct term, then a worked example on screen, a 3-point recap, one small thing to try, and the name of the next lesson.
+- One topic per lesson, explained completely. Open with a question a beginner would ask. One everyday comparison, then the correct term, then a worked example on screen, a 3-point recap, one small thing to try, and the name of the next lesson.
 - Use only ideas from earlier lessons. Simple English, short sentences. From Level 5, add a clearly marked deeper part with notation.
 - **Facts must be right.** Check every number, date and claim against a reliable source (standards, textbooks, official docs) before writing it. Leave out what cannot be checked. Compute worked examples in real code.
-- Long: 3-8 minutes (as long as the idea needs). Short: 25-55 s, the lesson's single most surprising idea, hook text on the first frame.
+- Long: **at least 20 minutes, up to an hour when the topic needs it** (Uzair, 2026-12-27): explain the whole topic from the very beginning, every part of it. Reach the length with teaching (more examples, a worked case, a quiz, history, common mistakes), never with repetition or slow talk. About 3,300 words make 20 minutes. Use `chapters` in lesson.json and `withChapters()`.
+- Every day: one long video and one Short. Short: 25-55 s, the lesson's single most surprising idea, hook text on the first frame.
 
 ## Look
 - Hand-drawn ink on tinted paper, the blue robot as the guide. Each lesson must be visually its own: different props, places, comparisons, layouts and `bg` colours, all drawn from the topic. YouTube does not monetise videos that look made from one template, so never re-skin an old lesson.
