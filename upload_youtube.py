@@ -25,8 +25,9 @@ def upload(name, publish_at=None):
     if ids != [CHANNEL]: sys.exit(f"WRONG CHANNEL {ids}, expected Zero to PhD ({CHANNEL}). Nothing was uploaded.")
     st = {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True}
     if publish_at: st["publishAt"] = datetime.datetime.fromisoformat(publish_at).astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
-    meta = {"snippet": {"title": les["title"][:100], "description": les["description"][:4900], "tags": les["tags"][:15], "categoryId": "27", "defaultLanguage": "en", "defaultAudioLanguage": "en"}, "status": st}
+    cf = f"{out}/chapters.txt"; desc = les["description"].replace("{chapters}", open(cf).read() if os.path.exists(cf) else "")
     vid_path = f"{out}/final.mp4"
+    meta = {"snippet": {"title": les["title"][:100], "description": desc[:4900], "tags": les["tags"][:15], "categoryId": "27", "defaultLanguage": "en", "defaultAudioLanguage": "en"}, "status": st}
     r = api("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", at, json.dumps(meta).encode(),
             {"Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(os.path.getsize(vid_path))})
     vid = json.loads(api("PUT", r.headers["Location"], at, open(vid_path, "rb").read(), {"Content-Type": "video/mp4"}).read())["id"]

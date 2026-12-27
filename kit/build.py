@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""VOICE=natural uses the real narrator voice (GitHub Actions); otherwise a quick draft voice.
+"""VOICE=natural uses the published voice from spoken/<lesson>/; otherwise a quick draft voice.
 Build one lesson: voice -> timeline -> frames -> sound -> final.mp4 (+ thumb.jpg for long videos).
 
   python3 kit/build.py <lesson folder name>                    full build into out/<lesson>/
@@ -14,14 +14,12 @@ SR, FPS = 48000, 30
 
 
 def voice(name, les, out):
-    natural = os.environ.get("VOICE") == "natural"; ref = "voice/narrator.wav"
-    key = json.dumps([les["lines"], natural, os.path.getsize(ref) if natural and os.path.exists(ref) else 0])
+    natural = os.environ.get("VOICE") == "natural"
+    key = json.dumps([les["lines"], les.get("chapters"), natural, sum(os.path.getsize(f"spoken/{name}/{f}") for f in os.listdir(f"spoken/{name}")) if natural else 0])
     kf = f"{out}/voice.key"
     if not (os.path.exists(kf) and open(kf).read() == key):
         if natural:
-            os.makedirs(f"{out}/v", exist_ok=True); json.dump(les["lines"], open(f"{out}/v/lines.json", "w"))
-            subprocess.run([".venv-voice/bin/python", "kit/speak.py", f"{out}/v/lines.json", f"{out}/v"], check=True)
-            say = lambda ln: sf.read(f"{out}/v/{ln['id']}.wav")
+            say = lambda ln: sf.read(f"spoken/{name}/{ln['id']}.flac")   # made by kit/speak.py on GitHub Actions
         else:   # quick draft voice, for timing and stills only
             from kokoro_onnx import Kokoro
             k = Kokoro("models/kokoro-v1.0.onnx", "models/voices-v1.0.bin")
@@ -37,9 +35,12 @@ def voice(name, les, out):
         V = np.concatenate(V); V = np.pad(V, (0, max(0, int(dur * SR) - len(V))))[:int(dur * SR)]
         sf.write(f"{out}/voice.wav", V * .9 / abs(V).max(), SR)
         short = les["format"] == "short"
-        json.dump(dict(l=tl, dur=dur, w=1080 if short else 1920, h=1920 if short else 1080), open(f"{out}/timeline.json", "w"))
+        json.dump(dict(l=tl, dur=dur, ch=les.get("chapters", []), w=1080 if short else 1920, h=1920 if short else 1080), open(f"{out}/timeline.json", "w"))
         open(kf, "w").write(key)
     tl = json.load(open(f"{out}/timeline.json"))
+    if les.get("chapters"):   # YouTube chapter list for the description
+        m = lambda t: f"{int(t // 60)}:{int(t % 60):02d}"
+        open(f"{out}/chapters.txt", "w").write("\n".join(m(0 if i == 0 else tl["l"][c]["t"] - 2.4) + " " + n for i, (c, n) in enumerate(les["chapters"])))
     open(f"{out}/timeline.js", "w").write("const TL=" + json.dumps(tl) + ";")
     return tl
 

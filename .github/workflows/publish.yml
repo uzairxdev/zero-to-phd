@@ -1,20 +1,31 @@
 name: Build and publish lessons
+# "status": "ready"   -> speak, draw, upload to YouTube
+# "status": "preview" -> speak only; the voice goes to the branch "samples" so a session can build and show the video
 on:
   push:
     branches: [main]
     paths: ["lessons/**"]
   workflow_dispatch:
     inputs:
-      retry:
-        description: "Also retry failed lessons"
-        type: boolean
-        default: true
+      retry: {description: "Also retry failed lessons", type: boolean, default: true}
 concurrency: {group: publish, cancel-in-progress: false}
 permissions: {contents: write}
+env:
+  RETRY: ${{ github.event.inputs.retry || 'false' }}
 jobs:
-  publish:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    outputs: {shards: "${{ steps.p.outputs.shards }}", count: "${{ steps.p.outputs.count }}", preview: "${{ steps.p.outputs.preview }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: python3 tools/plan.py | tee -a "$GITHUB_OUTPUT"
+  voice:
+    needs: plan
+    if: needs.plan.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: {fail-fast: false, matrix: {shard: "${{ fromJSON(needs.plan.outputs.shards) }}"}}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,25 +33,35 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: |
-            models
+            models/sherpa-onnx-whisper-base.en
             ~/.cache/huggingface
-          key: voices-v2
-      - name: Tools and voice model
-        run: bash tools/setup.sh && bash tools/setup_voice.sh
+          key: turbo-v1
+      - run: mkdir -p models && bash tools/setup_voice.sh
+      - run: .venv-voice/bin/python kit/speak.py ${{ matrix.shard }} ${{ needs.plan.outputs.count }} 2>&1 | grep -v "it/s"; exit ${PIPESTATUS[0]}
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "voice-${{ matrix.shard }}", path: spoken, retention-days: 2}
+  publish:
+    needs: [plan, voice]
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "voice-*", path: spoken, merge-multiple: true}
+      - name: Send preview voices to the samples branch
+        if: needs.plan.outputs.preview == 'true'
+        run: |
+          cp -r spoken /tmp/s && cd /tmp/s && git init -q -b samples && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "Voice preview"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" samples
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: SKIP_MODELS=1 bash tools/setup.sh
       - name: Build and upload
         env:
           YT_TOKEN_ZEROTOPHD: ${{ secrets.YT_TOKEN_ZEROTOPHD }}
-          RETRY: ${{ github.event.inputs.retry || 'false' }}
         run: python3 tools/ci.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: videos
-          path: |
-            out/*/final.mp4
-            out/*/thumb.jpg
-          retention-days: 7
-          if-no-files-found: ignore
       - name: Save the record
         if: always()
         run: |

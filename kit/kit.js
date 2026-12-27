@@ -76,8 +76,10 @@ const tick=(x,y,k,s=1,col=TEAL)=>sk([[x-24*s,y],[x-6*s,y+20*s],[x+28*s,y-24*s]],
 function chefHat(x,y,s){at(x,y,s,()=>{for(const[a,b,r]of[[-58,-62,44],[58,-62,44],[0,-88,56]])sk(el(a,b,r),{closed:1,fill:WHITE,seed:640+a,w:7});sk(rr(-80,-52,160,60,10),{closed:1,fill:WHITE,seed:643,w:7});g.fillStyle=WHITE;g.fillRect(-70,-72,140,30)})}
 // burnt-in captions for Shorts: the spoken line in groups of up to 4 words
 function captions(y=1500,z=74){for(const id in TL.l){const l=TL.l[id];if(T<l.t-.05||T>l.t+l.d+.12)continue;const w=l.x.split(' '),n=Math.ceil(w.length/4),q=Math.ceil(w.length/n);let p=0;for(let i=0;i<w.length;i+=q){const s=w.slice(i,i+q).join(' '),a=l.t+l.d*p/l.x.length;p+=s.length+1;const b=i+q>=w.length?l.t+l.d+.12:l.t+l.d*p/l.x.length;if(T>=a-.05&&T<b-.05){const zz=Math.min(z,z*(W-130)/tw(s,z)),wd=tw(s,zz)+60;sk(rr(W/2-wd/2,y-zz*.8,wd,zz*1.6,26),{closed:1,fill:INK,seed:650,w:4});tx(s,W/2,y+2,zz,{al:'center',col:WHITE})}}}}
+// a full-screen chapter card: withChapters(list) puts one before every chapter in lesson.json except the first (leave a 2.9 s pause there)
+const withChapters=L=>L.flatMap(s=>{const i=TL.ch.findIndex(c=>c[0]==s.from);if(i<1)return[s];const col=[RED,BLUE,TEAL,'#7A4FC9','#C9731A'][i%5];return[{from:s.from,lead:2.45,bg:col,fn:()=>{const t=S(s.from)-2.45,z=Math.min(118,118*1560/tw(TL.ch[i][1],118));tx(String(i),960,390,330,{al:'center',col:'rgba(255,255,255,.28)',k:P(t+.35)});tx(TL.ch[i][1],960,600,z,{al:'center',col:WHITE,k:P(t+.5)});TL.ch.slice(1).forEach((_,q,a)=>{const x=960+(q-(a.length-1)/2)*58;sk(el(x,800,q+1==i?17:10),{closed:1,fill:q<i?WHITE:'rgba(255,255,255,.35)',w:0,seed:660+q})})}},s]});
 // ---- frame: SCENES=[{from:'line id',bg:'cream',fn}], first scene starts at 0; the camera pans between scenes
-const PAN=.65,sc0=i=>i?S(SCENES[i].from)-.5:0;
+const PAN=.65,sc0=i=>i?S(SCENES[i].from)-(SCENES[i].lead||.5):0;
 window.sfx=()=>[...SCENES.slice(1).map((_,i)=>[sc0(i+1),'whoosh']),...(typeof SFX==='undefined'?[]:SFX())];
 window.draw=t=>{T=t;B=Math.floor(t*7);g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.clearRect(0,0,W,H);
  SCENES.forEach((s,i)=>{const a=sc0(i),e=i<SCENES.length-1?sc0(i+1)+PAN:1e9;if(t<a||t>=e)return;const up=W<H,x=(i?1-E(a,PAN):0)-(i<SCENES.length-1?E(sc0(i+1),PAN):0);

@@ -2,8 +2,8 @@
  "level": 1,
  "lesson": 1,
  "format": "long",
- "title": "What Is a Computer? Explained From Zero | Lesson 1",
- "description": "What is a computer, really? In this first lesson of Zero to PhD you'll get an answer simple enough to explain to anyone: a computer is a machine that follows instructions.\n\nWe follow a cook in a kitchen, a calculator adding 7 + 5, and a robot that takes \"put the jam on the bread\" far too literally.\n\nYou will learn:\n- what a computer is\n- input, processing, output and storage\n- why computers are fast and reliable, but not clever\n- why changing the program changes what the machine can do\n\nTry it: find three things in your room with a computer inside, and tell us in the comments.\n\nZero to PhD is a complete computer course, from the very first lesson to research level. Next lesson: input, process, output and storage.\n\nMade with animation written in code and an AI voice.\n\n#computerscience #computerbasics #learncomputers",
+ "title": "What Is a Computer? The Complete Beginner's Guide | Lesson 1",
+ "description": "What is a computer, really? This complete first lesson of Zero to PhD starts from nothing and ends with a full picture: what a computer does, what is inside it, how it understands us with only 0 and 1, where it came from, and what it can never do. No earlier knowledge needed.\n\n{chapters}\n\nTry it: find three things in your room with a computer inside. What is the input, and what is the output? Tell us in the comments.\n\nNext lesson: input, processing, output and storage.\n\nZero to PhD is a complete computer course, from the very first lesson to research level. The animation is drawn in code and the narrator is an AI voice.\n\n#computerscience #computerbasics #learncomputers",
  "tags": [
   "what is a computer",
   "computer basics",
@@ -13,172 +13,874 @@
   "computer science basics",
   "zero to phd"
  ],
- "status": "draft",
+ "status": "preview",
  "lines": [
   {
    "id": "h1",
    "text": "A phone, a washing machine, and a rocket. What do these three things have in common?",
-   "pause": 0.3
+   "pause": 0.35
   },
   {
    "id": "h2",
    "text": "Inside each one, there is a computer.",
-   "pause": 0.6
+   "pause": 0.7
   },
   {
    "id": "h3",
-   "text": "So what exactly is a computer? By the end of this video, you will be able to explain it to anyone.",
-   "pause": 0.8
+   "text": "So what exactly is a computer? In this lesson we answer that question completely, from the very beginning.",
+   "pause": 0.5
+  },
+  {
+   "id": "h4",
+   "text": "We will see what a computer does, what is inside it, how it understands us, where it came from, and what it can never do. You don't need to know anything before we start.",
+   "pause": 2.9
+  },
+  {
+   "id": "l1",
+   "text": "Before we look inside, think about one normal morning. An alarm on your phone wakes you up. A computer was counting the time while you were sleeping.",
+   "pause": 0.5
+  },
+  {
+   "id": "l2",
+   "text": "You put bread in the oven, and the oven watches the temperature. At the shop, a machine reads the lines on a milk bottle, and finds the price.",
+   "pause": 0.5
+  },
+  {
+   "id": "l3",
+   "text": "The traffic lights change. The bus card beeps. A message arrives from a friend in another country.",
+   "pause": 0.5
+  },
+  {
+   "id": "l4",
+   "text": "You have not opened a laptop yet, and you have already used computers many times. That is why this lesson matters. If you understand computers, you understand a big part of modern life.",
+   "pause": 2.9
   },
   {
    "id": "d1",
    "text": "Here is the simplest answer. A computer is a machine that follows instructions.",
-   "pause": 0.45
+   "pause": 0.5
   },
   {
    "id": "d2",
    "text": "Give it some information, tell it what to do, and it gives you back a result.",
-   "pause": 0.8
+   "pause": 0.9
   },
   {
    "id": "k1",
    "text": "Think of a cook in a kitchen.",
-   "pause": 0.3
+   "pause": 0.35
   },
   {
    "id": "k2",
    "text": "Tomatoes and onions come in. The cook follows a recipe, step by step. And out comes a hot bowl of soup.",
-   "pause": 0.5
+   "pause": 0.6
   },
   {
    "id": "k3",
    "text": "Change the recipe, and the same cook, in the same kitchen, makes something completely different.",
-   "pause": 0.5
+   "pause": 0.6
   },
   {
    "id": "k4",
    "text": "A computer works the same way. The information is the ingredients. The program is the recipe. And the result is the meal.",
-   "pause": 0.8
+   "pause": 0.9
   },
   {
    "id": "n1",
    "text": "These parts have proper names. What goes in is called input.",
-   "pause": 0.35
+   "pause": 0.45
   },
   {
    "id": "n2",
    "text": "The work done on it is called processing.",
-   "pause": 0.35
+   "pause": 0.45
   },
   {
    "id": "n3",
    "text": "What comes out is called output.",
-   "pause": 0.35
+   "pause": 0.45
   },
   {
    "id": "n4",
    "text": "And the place where things are kept for later is called storage.",
-   "pause": 0.8
+   "pause": 0.9
+  },
+  {
+   "id": "g1",
+   "text": "Input can come from many places. A keyboard, a mouse, a touch screen, a microphone, a camera. Even a sensor that feels temperature is an input device.",
+   "pause": 0.5
+  },
+  {
+   "id": "g2",
+   "text": "Output can take many forms too. A picture on a screen, sound from a speaker, words on paper from a printer, or a motor that turns a wheel.",
+   "pause": 0.5
+  },
+  {
+   "id": "g3",
+   "text": "Here is a small question. Is a touch screen input, or output? It is both. It feels your finger, and it shows you a picture.",
+   "pause": 0.9
   },
   {
    "id": "e1",
    "text": "Let's watch it happen. You open a calculator, and press seven, plus, five, equals.",
-   "pause": 0.4
+   "pause": 0.5
   },
   {
    "id": "e2",
    "text": "Your finger presses are the input. The computer adds the numbers. That is the processing.",
-   "pause": 0.35
+   "pause": 0.45
   },
   {
    "id": "e3",
    "text": "And the screen shows twelve. That is the output.",
-   "pause": 0.4
+   "pause": 0.5
   },
   {
    "id": "e4",
    "text": "It happens so fast that it feels like magic. But it is only steps.",
+   "pause": 2.9
+  },
+  {
+   "id": "p1",
+   "text": "So let's look at those steps. What is an instruction?",
+   "pause": 0.45
+  },
+  {
+   "id": "p2",
+   "text": "An instruction is one small, clear order. Add these two numbers. Copy this. Compare these two things. Show this on the screen.",
+   "pause": 0.5
+  },
+  {
+   "id": "p3",
+   "text": "Each one is so simple that it looks useless alone. But put many of them in the right order, and you get a program.",
+   "pause": 0.5
+  },
+  {
+   "id": "p4",
+   "text": "A program is a list of instructions that does a job.",
    "pause": 0.8
   },
   {
-   "id": "w1",
-   "text": "So, is a computer clever? Not really.",
+   "id": "q1",
+   "text": "Let's write one together, in plain English. The job is this: find the total price of a shopping basket.",
+   "pause": 0.5
+  },
+  {
+   "id": "q2",
+   "text": "Step one. Start with a total of zero.",
    "pause": 0.4
   },
   {
+   "id": "q3",
+   "text": "Step two. Take the next item, and add its price to the total.",
+   "pause": 0.4
+  },
+  {
+   "id": "q4",
+   "text": "Step three. If there are more items, go back to step two.",
+   "pause": 0.4
+  },
+  {
+   "id": "q5",
+   "text": "Step four. When there are no items left, show the total.",
+   "pause": 0.6
+  },
+  {
+   "id": "q6",
+   "text": "Now follow it like a computer. Bread is two. The total is two. Milk is three. The total is five. Apples are four. The total is nine.",
+   "pause": 0.5
+  },
+  {
+   "id": "q7",
+   "text": "No more items. So the computer shows nine.",
+   "pause": 0.6
+  },
+  {
+   "id": "q8",
+   "text": "Notice something beautiful. The same four steps work for three items, or for three thousand. We wrote the steps once, and the computer repeats them for us.",
+   "pause": 0.9
+  },
+  {
+   "id": "o1",
+   "text": "Inside that small program there are three ideas, and almost every program in the world is built from them.",
+   "pause": 0.5
+  },
+  {
+   "id": "o2",
+   "text": "The first is order. Do this, then this, then this.",
+   "pause": 0.45
+  },
+  {
+   "id": "o3",
+   "text": "The second is a decision. If something is true, do one thing. If not, do another.",
+   "pause": 0.45
+  },
+  {
+   "id": "o4",
+   "text": "And the third is repeating. Do it again, until the job is finished.",
+   "pause": 0.5
+  },
+  {
+   "id": "o5",
+   "text": "Order, decisions, and repeating. A game, a bank, and a weather forecast are all made from these same three ideas.",
+   "pause": 0.9
+  },
+  {
+   "id": "oa",
+   "text": "Let's see a decision at work. You stand at a cash machine, and you ask for one hundred.",
+   "pause": 0.5
+  },
+  {
+   "id": "ob",
+   "text": "The program checks. Is the secret number correct? If not, it says, try again. If yes, it goes on.",
+   "pause": 0.5
+  },
+  {
+   "id": "oc",
+   "text": "Then it checks again. Is there enough money in the account? If not, it says sorry. If yes, it gives you the money, and it writes down the new balance.",
+   "pause": 0.5
+  },
+  {
+   "id": "od",
+   "text": "The machine is not thinking about you. It is walking along a path, and at every corner, a yes or a no decides where to turn.",
+   "pause": 2.9
+  },
+  {
+   "id": "b1",
+   "text": "But here is a puzzle. A computer is made of metal, plastic, and silicon. It doesn't know English. So how can it understand anything?",
+   "pause": 0.5
+  },
+  {
+   "id": "b2",
+   "text": "The answer is electricity. Deep inside a computer there are very tiny switches. And a switch can be only two things. Off, or on.",
+   "pause": 0.5
+  },
+  {
+   "id": "b3",
+   "text": "We write off as zero, and on as one. That is the only alphabet a computer has.",
+   "pause": 0.6
+  },
+  {
+   "id": "b4",
+   "text": "One switch can't say much. But put eight switches in a row, and you can make two hundred and fifty six different patterns.",
+   "pause": 0.5
+  },
+  {
+   "id": "b5",
+   "text": "One zero, or one one, is called a bit. Eight bits together are called a byte.",
+   "pause": 0.7
+  },
+  {
+   "id": "ba",
+   "text": "You will hear bigger words too. About a thousand bytes is a kilobyte. That is a short page of simple text.",
+   "pause": 0.5
+  },
+  {
+   "id": "bb",
+   "text": "About a million bytes is a megabyte. One photo from a phone is often a few megabytes.",
+   "pause": 0.5
+  },
+  {
+   "id": "bc",
+   "text": "About a thousand million bytes is a gigabyte. A long film can be a few gigabytes. And a thousand gigabytes is a terabyte.",
+   "pause": 0.5
+  },
+  {
+   "id": "bd",
+   "text": "So when a phone has one hundred and twenty eight gigabytes of storage, you now know what that means. It is a very, very long row of tiny switches.",
+   "pause": 0.9
+  },
+  {
+   "id": "a1",
+   "text": "Now we make an agreement. Let's say that every letter has a number. Capital A is number sixty five.",
+   "pause": 0.5
+  },
+  {
+   "id": "a2",
+   "text": "And sixty five, written with zeros and ones, looks like this. So when you press A on the keyboard, this pattern of switches travels into the computer.",
+   "pause": 0.6
+  },
+  {
+   "id": "a3",
+   "text": "Pictures work in the same way. Look very closely at a photo, and you find small dots of colour. They are called pixels.",
+   "pause": 0.5
+  },
+  {
+   "id": "a4",
+   "text": "Each pixel is just three numbers. How much red, how much green, and how much blue.",
+   "pause": 0.6
+  },
+  {
+   "id": "a5",
+   "text": "Sound is numbers too. The computer measures the sound wave again and again, thousands of times every second, and writes down each measurement.",
+   "pause": 0.5
+  },
+  {
+   "id": "a6",
+   "text": "Letters, photos, songs, and videos. For a computer, all of them are numbers. And all of those numbers are zeros and ones.",
+   "pause": 2.9
+  },
+  {
+   "id": "i1",
+   "text": "Now let's open the box, and see what is inside. A laptop, a phone, and a big desktop computer look different, but they have the same main parts.",
+   "pause": 0.5
+  },
+  {
+   "id": "i2",
+   "text": "The first part is the processor. People also call it the C P U. This is the part that follows the instructions.",
+   "pause": 0.5
+  },
+  {
+   "id": "i3",
+   "text": "It takes one instruction, does it, and takes the next one. It does this billions of times every second.",
+   "pause": 0.6
+  },
+  {
+   "id": "ia",
+   "text": "Let's slow it down, and watch the processor add seven and five. First, it fetches. It brings the next instruction from memory.",
+   "pause": 0.5
+  },
+  {
+   "id": "ib",
+   "text": "Second, it decodes. That means it works out what the instruction is asking for. This one says, add.",
+   "pause": 0.5
+  },
+  {
+   "id": "ic",
+   "text": "Third, it executes. It does the work. Seven plus five is twelve. And it puts the answer in a safe place.",
+   "pause": 0.5
+  },
+  {
+   "id": "id",
+   "text": "Fetch, decode, execute. Then the next one, and the next one. This little circle is the heartbeat of every computer.",
+   "pause": 0.9
+  },
+  {
+   "id": "i4",
+   "text": "The second part is the memory, also called RAM. Think of it as your desk. The things you are working on right now are on the desk, close to your hand.",
+   "pause": 0.5
+  },
+  {
+   "id": "i5",
+   "text": "A bigger desk means that you can keep more things open at the same time. But when the power goes off, this desk is wiped clean.",
+   "pause": 0.6
+  },
+  {
+   "id": "i6",
+   "text": "The third part is the storage. Think of a cupboard. It is slower to reach, but it is much bigger, and it keeps everything, even when the power is off.",
+   "pause": 0.5
+  },
+  {
+   "id": "i7",
+   "text": "Your photos, your apps, and your files all live in the cupboard. When you open one, a copy is brought to the desk.",
+   "pause": 0.6
+  },
+  {
+   "id": "i8",
+   "text": "Then there is the motherboard. It is the large board that connects all the parts, like the roads in a city.",
+   "pause": 0.5
+  },
+  {
+   "id": "i9",
+   "text": "And the last part is the power supply, or the battery. Without electricity, all those tiny switches can do nothing.",
+   "pause": 2.9
+  },
+  {
+   "id": "w1",
+   "text": "Let's see how these parts work as a team. You tap on a photo in your phone. What really happens?",
+   "pause": 0.5
+  },
+  {
    "id": "w2",
-   "text": "Ask a robot to make a jam sandwich, and say: put the jam on the bread.",
-   "pause": 0.35
+   "text": "First, the screen feels your finger, and sends the position of your touch to the processor. That is the input.",
+   "pause": 0.45
   },
   {
    "id": "w3",
-   "text": "It puts the whole jar on the bread. It did exactly what you said, not what you meant.",
+   "text": "The processor works out what you touched. It was a photo. So it asks the storage for that photo.",
    "pause": 0.45
   },
   {
    "id": "w4",
-   "text": "A computer does not know what you want. It only has its instructions.",
-   "pause": 0.8
+   "text": "The storage sends a copy to the memory. Now the photo is on the desk.",
+   "pause": 0.45
   },
   {
-   "id": "s1",
-   "text": "Then why are computers so useful? Three reasons.",
-   "pause": 0.35
+   "id": "w5",
+   "text": "The processor reads the numbers, and turns them into millions of coloured dots.",
+   "pause": 0.45
   },
   {
-   "id": "s2",
-   "text": "They are fast. An ordinary laptop can do billions of simple steps every second.",
-   "pause": 0.4
+   "id": "w6",
+   "text": "And the screen lights up those dots. That is the output. You see your photo.",
+   "pause": 0.6
   },
   {
-   "id": "s3",
-   "text": "They are reliable. They can repeat the same step a million times, and never get bored.",
-   "pause": 0.4
+   "id": "w7",
+   "text": "All of that takes less time than one blink of your eye.",
+   "pause": 0.9
   },
   {
-   "id": "s4",
-   "text": "And they are flexible. Load a new program, and the same machine becomes a music player, a game, or a map.",
-   "pause": 0.8
+   "id": "ta",
+   "text": "Now you can even understand a famous piece of advice. When something goes wrong, people say: turn it off, and on again. Why does that work so often?",
+   "pause": 0.5
   },
   {
-   "id": "x1",
-   "text": "That last one is the big secret. A toaster does one job.",
-   "pause": 0.35
+   "id": "tb",
+   "text": "While a computer runs, many programs leave things on the desk. Sometimes a program makes a mistake, and leaves a mess there.",
+   "pause": 0.5
   },
   {
-   "id": "x2",
-   "text": "But a computer can be given a new job, just by changing its instructions.",
-   "pause": 0.8
+   "id": "tc",
+   "text": "Switch the power off, and the desk is wiped clean. Switch it on, and the computer starts again, from the good copy in the cupboard.",
+   "pause": 0.5
   },
   {
-   "id": "r0",
-   "text": "Let's put it all together.",
-   "pause": 0.3
+   "id": "td",
+   "text": "The mess is gone. And the files that you saved are still safe.",
+   "pause": 2.9
+  },
+  {
+   "id": "f1",
+   "text": "You have now met the parts that you can touch. The screen, the processor, the memory. All of these are called hardware.",
+   "pause": 0.5
+  },
+  {
+   "id": "f2",
+   "text": "But hardware alone does nothing. It needs instructions. All the programs, together, are called software.",
+   "pause": 0.5
+  },
+  {
+   "id": "f3",
+   "text": "Think about a piano. The piano is the hardware. The music is the software. You can touch the piano, but you can't touch the music. And you need both.",
+   "pause": 0.6
+  },
+  {
+   "id": "f4",
+   "text": "One piece of software is special. It is called the operating system. It starts first, and it manages everything else.",
+   "pause": 0.5
+  },
+  {
+   "id": "f5",
+   "text": "It is like the manager of a hotel. It gives every app a room, shares the memory, listens to the keyboard, and makes sure that nobody disturbs the other guests.",
+   "pause": 0.6
+  },
+  {
+   "id": "f6",
+   "text": "On top of the operating system, we have applications, or apps. Those are the programs that you choose. A browser, a camera, a game.",
+   "pause": 0.9
+  },
+  {
+   "id": "fa",
+   "text": "But who writes all this software? People do. They are called programmers. And they don't write long rows of zeros and ones.",
+   "pause": 0.5
+  },
+  {
+   "id": "fb",
+   "text": "They write in a programming language, like Python. It looks a little like English, and a little like mathematics. For example: print, hello.",
+   "pause": 0.5
+  },
+  {
+   "id": "fc",
+   "text": "Then another program translates those words into the zeros and ones that the processor can follow. So a programmer writes for people, and the translator writes for the machine.",
+   "pause": 0.5
+  },
+  {
+   "id": "fd",
+   "text": "You will write your own first program in level four of this course. By then, it will feel easy.",
+   "pause": 2.9
   },
   {
    "id": "r1",
-   "text": "One. A computer is a machine that follows instructions.",
-   "pause": 0.35
+   "text": "Now, where did this wonderful machine come from? For a long time, the word computer did not mean a machine at all. It meant a person.",
+   "pause": 0.5
   },
   {
    "id": "r2",
-   "text": "Two. It takes input, processes it, gives output, and can store things for later.",
-   "pause": 0.35
+   "text": "A computer was someone whose job was to do long calculations by hand, all day.",
+   "pause": 0.6
   },
   {
    "id": "r3",
-   "text": "Three. Change the program, and you change what it can do.",
-   "pause": 0.8
+   "text": "The next idea came from weaving. In the early eighteen hundreds, in France, Joseph Marie Jacquard built a loom that was controlled by cards with holes in them.",
+   "pause": 0.5
+  },
+  {
+   "id": "r4",
+   "text": "Change the cards, and the loom weaves a new pattern. Does that sound familiar? It is our cook again, with a new recipe.",
+   "pause": 0.6
+  },
+  {
+   "id": "r5",
+   "text": "In the eighteen thirties, the English mathematician Charles Babbage designed a machine of gears and wheels. It was planned to do any calculation, and to be controlled by cards. But it was never finished.",
+   "pause": 0.5
+  },
+  {
+   "id": "r6",
+   "text": "Ada Lovelace studied his design. In eighteen forty three, she published the steps it could follow to solve a hard problem in mathematics. Many people call this the first computer program.",
+   "pause": 0.7
+  },
+  {
+   "id": "r7",
+   "text": "About a hundred years later, machines became electronic. In Britain, during the second world war, a machine called Colossus helped to break secret codes.",
+   "pause": 0.5
+  },
+  {
+   "id": "r8",
+   "text": "And in America, ENIAC was completed in nineteen forty five. It used about eighteen thousand glass tubes, it weighed around thirty tons, and it filled a large room.",
+   "pause": 0.7
+  },
+  {
+   "id": "r9",
+   "text": "Those glass tubes were big and hot, and they often failed. Then, in nineteen forty seven, came the transistor. A tiny switch, with no moving parts.",
+   "pause": 0.5
+  },
+  {
+   "id": "r10",
+   "text": "Later, people learned to put many transistors on one small piece of silicon. We call it a chip. A modern phone chip has billions of them.",
+   "pause": 0.7
+  },
+  {
+   "id": "ra",
+   "text": "Computers became smaller and cheaper. In the nineteen seventies and eighties, they left the big laboratories, and came to desks in homes and schools.",
+   "pause": 0.5
+  },
+  {
+   "id": "rb",
+   "text": "In the nineteen nineties, the world wide web brought millions of people online. And after two thousand and seven, touch screen phones put a computer in almost every pocket.",
+   "pause": 0.5
+  },
+  {
+   "id": "rc",
+   "text": "From a machine that filled a room, to a machine that fits in your hand. And the basic idea never changed. Follow the instructions.",
+   "pause": 0.9
+  },
+  {
+   "id": "m1",
+   "text": "Here is how far we have come. The computer that guided astronauts to the moon weighed about thirty two kilograms. Its working memory was about four kilobytes.",
+   "pause": 0.5
+  },
+  {
+   "id": "m2",
+   "text": "A phone with eight gigabytes of memory has about two million times more. And you carry it in your pocket.",
+   "pause": 2.9
   },
   {
    "id": "t1",
-   "text": "Now try this. Look around your room, and find three things with a computer inside.",
+   "text": "Today, computers come in many sizes. The smallest ones hide inside other things. A washing machine, a car, a microwave oven, a traffic light.",
    "pause": 0.5
   },
   {
    "id": "t2",
-   "text": "Next time, we take a closer look at input, process, output, and storage. See you in lesson two.",
+   "text": "They are called embedded computers. They usually do one special job, and you may never notice them.",
+   "pause": 0.5
+  },
+  {
+   "id": "t3",
+   "text": "Then come the personal ones. Watches, phones, tablets, laptops, and desktops. These can do almost any job, if you give them the right software.",
+   "pause": 0.5
+  },
+  {
+   "id": "t4",
+   "text": "Bigger than those are servers. A server is a computer that works for other computers. When you watch a video online, a server somewhere is sending it to you.",
+   "pause": 0.5
+  },
+  {
+   "id": "t5",
+   "text": "And at the top are supercomputers. They fill whole halls, and they have millions of processor cores. Scientists use them to forecast the weather, and to study new medicines.",
+   "pause": 2.9
+  },
+  {
+   "id": "u1",
+   "text": "There is one more thing that makes computers powerful. They can talk to each other.",
+   "pause": 0.5
+  },
+  {
+   "id": "u2",
+   "text": "Connect two computers, and they can share information. Connect many of them together, and you have a network. Connect networks all over the world, and you have the internet.",
+   "pause": 0.5
+  },
+  {
+   "id": "u3",
+   "text": "You may have heard of the cloud. It sounds like something in the sky. It isn't. The cloud is simply other people's computers, in big buildings, that you use through the internet.",
+   "pause": 0.6
+  },
+  {
+   "id": "u4",
+   "text": "When you save a photo in the cloud, it is copied to the storage of one of those computers. That is why you can open it from another phone.",
+   "pause": 2.9
+  },
+  {
+   "id": "s1",
+   "text": "So, why are computers so useful? Three reasons.",
+   "pause": 0.4
+  },
+  {
+   "id": "s2",
+   "text": "They are fast. An ordinary laptop can do billions of simple steps every second.",
+   "pause": 0.45
+  },
+  {
+   "id": "s3",
+   "text": "They are reliable. They can repeat the same step a million times, and never get bored.",
+   "pause": 0.45
+  },
+  {
+   "id": "s4",
+   "text": "And they are flexible. Load a new program, and the same machine becomes a music player, a game, or a map.",
+   "pause": 0.6
+  },
+  {
+   "id": "x1",
+   "text": "That last one is the big secret. A simple toaster does one job.",
+   "pause": 0.45
+  },
+  {
+   "id": "x2",
+   "text": "But a computer can be given a new job, just by changing its instructions.",
+   "pause": 0.9
+  },
+  {
+   "id": "ha",
+   "text": "Let's compare a computer with you. Ask both to multiply two ten digit numbers. The computer wins, before you can pick up a pencil.",
+   "pause": 0.5
+  },
+  {
+   "id": "hb",
+   "text": "Now show both a drawing of a friend, made by a small child. You smile. You know who it is, and you know why the child drew it. The computer can only compare numbers.",
+   "pause": 0.5
+  },
+  {
+   "id": "hc",
+   "text": "So a computer is not a better human, and not a worse one. It is a different kind of thing. The best results come when each one does what it is good at.",
+   "pause": 2.9
+  },
+  {
+   "id": "j1",
+   "text": "Then, is a computer clever? Not really.",
+   "pause": 0.5
+  },
+  {
+   "id": "j2",
+   "text": "Ask a robot to make a jam sandwich, and say: put the jam on the bread.",
+   "pause": 0.45
+  },
+  {
+   "id": "j3",
+   "text": "It puts the whole jar on the bread. It did exactly what you said, not what you meant.",
+   "pause": 0.6
+  },
+  {
+   "id": "j4",
+   "text": "This is why programs have mistakes. We call a mistake in a program a bug. The computer is not being stupid. It is following a wrong instruction, perfectly.",
+   "pause": 0.6
+  },
+  {
+   "id": "j5",
+   "text": "So here is what a computer can't do. It can't know what you really meant. And if you give it wrong information, it will give you a wrong answer, very quickly.",
+   "pause": 2.9
+  },
+  {
+   "id": "v1",
+   "text": "You may ask: what about artificial intelligence? It can talk, and it can draw. Is that still a computer following instructions?",
+   "pause": 0.5
+  },
+  {
+   "id": "v2",
+   "text": "Yes, it is. The difference is in how the instructions are made.",
+   "pause": 0.5
+  },
+  {
+   "id": "v3",
+   "text": "In a normal program, a person writes the rules. In most modern AI, a person writes a program that learns from examples. It looks at a huge number of them, and slowly adjusts its own numbers, until its answers get better.",
+   "pause": 0.6
+  },
+  {
+   "id": "v4",
+   "text": "Under all of that, it is the same machine. Zeros and ones, and simple steps, billions of times every second. We will build up to this, later in the course.",
+   "pause": 0.9
+  },
+  {
+   "id": "va",
+   "text": "There is one mistake that many beginners make. They think computers are only for people who are very good at mathematics.",
+   "pause": 0.5
+  },
+  {
+   "id": "vb",
+   "text": "It isn't true. You have just learned about input, memory, bits, and programs, and you needed nothing more than a kitchen and a shopping basket.",
+   "pause": 0.5
+  },
+  {
+   "id": "vc",
+   "text": "Computers were made by people, one small idea at a time. And you can learn them in the same way. One small idea at a time.",
+   "pause": 2.9
+  },
+  {
+   "id": "c1",
+   "text": "Now let's test what you know. I will show you something, and you decide. Is there a computer inside?",
+   "pause": 0.5
+  },
+  {
+   "id": "c2",
+   "text": "Number one. An old light switch on the wall.",
+   "pause": 2.4
+  },
+  {
+   "id": "c3",
+   "text": "No. It only connects a wire, or breaks it. It doesn't follow a list of instructions.",
+   "pause": 0.6
+  },
+  {
+   "id": "c4",
+   "text": "Number two. A smart watch.",
+   "pause": 2.4
+  },
+  {
+   "id": "c5",
+   "text": "Yes. It has input from its sensors, a processor, memory, and a screen. It is a small computer on your arm.",
+   "pause": 0.6
+  },
+  {
+   "id": "c6",
+   "text": "Number three. A modern car.",
+   "pause": 2.4
+  },
+  {
+   "id": "c7",
+   "text": "Yes, and not only one. A modern car has many small computers. For the engine, for the brakes, and for the screen.",
+   "pause": 0.6
+  },
+  {
+   "id": "c8",
+   "text": "Number four. A wind up clock, with a spring and gears.",
+   "pause": 2.4
+  },
+  {
+   "id": "c9",
+   "text": "No. It is a clever machine, but it can do only one thing, and you can't give it new instructions.",
+   "pause": 0.9
+  },
+  {
+   "id": "ca",
+   "text": "And here is a simple way to decide, every time. Ask three questions. Does it take information in? Does it follow stored instructions? Does it give a result?",
+   "pause": 0.5
+  },
+  {
+   "id": "cb",
+   "text": "If the answer is yes, three times, you are looking at a computer.",
+   "pause": 2.9
+  },
+  {
+   "id": "z0",
+   "text": "Let's put it all together.",
+   "pause": 0.4
+  },
+  {
+   "id": "z1",
+   "text": "One. A computer is a machine that follows instructions.",
+   "pause": 0.5
+  },
+  {
+   "id": "z2",
+   "text": "Two. It takes input, processes it, gives output, and stores things for later.",
+   "pause": 0.5
+  },
+  {
+   "id": "z3",
+   "text": "Three. Inside, everything is a number, and every number is zeros and ones.",
+   "pause": 0.5
+  },
+  {
+   "id": "z4",
+   "text": "Four. Hardware is what you can touch. Software is the instructions.",
+   "pause": 0.5
+  },
+  {
+   "id": "z5",
+   "text": "Five. It is fast, reliable, and flexible. But it only does what it is told.",
+   "pause": 0.9
+  },
+  {
+   "id": "y1",
+   "text": "Now try this. Look around your room, and find three things with a computer inside. For each one, ask: what is its input, and what is its output?",
+   "pause": 0.6
+  },
+  {
+   "id": "y2",
+   "text": "In the next lesson, we take those four words, input, processing, output, and storage, and go much deeper.",
+   "pause": 0.6
+  },
+  {
+   "id": "y3",
+   "text": "This is Zero to PhD. We started from zero today. See you in lesson two.",
    "pause": 0.4
   }
- ]
+ ],
+ "chapters": [
+  [
+   "h1",
+   "What do a phone and a rocket share?"
+  ],
+  [
+   "l1",
+   "A morning full of computers"
+  ],
+  [
+   "d1",
+   "What a computer is"
+  ],
+  [
+   "p1",
+   "Instructions and programs"
+  ],
+  [
+   "b1",
+   "How it understands: zeros and ones"
+  ],
+  [
+   "i1",
+   "Inside the box"
+  ],
+  [
+   "w1",
+   "What happens when you tap a photo"
+  ],
+  [
+   "f1",
+   "Hardware and software"
+  ],
+  [
+   "r1",
+   "A short history"
+  ],
+  [
+   "t1",
+   "Kinds of computers"
+  ],
+  [
+   "u1",
+   "The internet and the cloud"
+  ],
+  [
+   "s1",
+   "Why computers are so useful"
+  ],
+  [
+   "j1",
+   "What a computer can't do"
+  ],
+  [
+   "v1",
+   "What about AI?"
+  ],
+  [
+   "c1",
+   "Quiz: is there a computer inside?"
+  ],
+  [
+   "z0",
+   "Recap"
+  ]
+ ],
+ "tail": 1.6
 }
