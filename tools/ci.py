@@ -5,7 +5,7 @@ No "publish_at" (normal) = scheduled for the next free slot of tools/slot.py. An
 (the next free slot if it is already past). "private" = stays private, only when Uzair asks. Result goes back into lesson.json (uploaded/failed) and uploads.log.
 Without the YT_TOKEN_ZEROTOPHD secret the video is only built (it is kept as a workflow artifact) and stays "ready".
 """
-import datetime, glob, json, os, subprocess, sys
+import datetime, glob, json, os, shutil, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT); os.environ["VOICE"] = "natural"; sys.path.insert(0, ROOT)
 from upload_youtube import upload
 from slot import next_slot, when
@@ -21,6 +21,7 @@ for p in sorted(glob.glob("lessons/*/lesson.json")):
         soon = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=20)
         if t != "private" and (not t or when(t) < soon): t = next_slot(les["format"], name)
         les.update(status="uploaded", url=upload(name, None if t == "private" else t), published_at=t); les.pop("error", None); print("UPLOADED", les["url"], t)
+        if os.path.exists(f"out/{name}/thumb.jpg"): shutil.copy(f"out/{name}/thumb.jpg", f"lessons/{name}/thumb.jpg")   # tools/youtube_check.py can set it later
     except (Exception, SystemExit) as e:
         les.update(status="failed", error=str(e)[-400:]); bad.append(name); print("::error::", name, e)
     json.dump(les, open(p, "w"), indent=1, ensure_ascii=False)

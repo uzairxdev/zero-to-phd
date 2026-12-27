@@ -1,0 +1,12 @@
+name: Check YouTube
+# Shows what YouTube did with our uploads and sets missing thumbnails. Start it by hand, or: gh workflow run check.yml
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env: {YT_TOKEN_ZEROTOPHD: "${{ secrets.YT_TOKEN_ZEROTOPHD }}"}
+        run: python3 tools/youtube_check.py
