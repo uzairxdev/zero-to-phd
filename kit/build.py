@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build one lesson: voice -> timeline -> frames -> sound -> final.mp4 (+ thumb.jpg for long videos).
+"""VOICE=natural uses the real narrator voice (GitHub Actions); otherwise a quick draft voice.
+Build one lesson: voice -> timeline -> frames -> sound -> final.mp4 (+ thumb.jpg for long videos).
 
   python3 kit/build.py <lesson folder name>                    full build into out/<lesson>/
   python3 kit/build.py <lesson> --sound                        new sound on the frames already drawn
@@ -13,14 +14,21 @@ SR, FPS = 48000, 30
 
 
 def voice(name, les, out):
-    key = json.dumps([les["lines"], les.get("voice", "am_michael"), les.get("speed", 1.04)])
+    natural = os.environ.get("VOICE") == "natural"; ref = "voice/narrator.wav"
+    key = json.dumps([les["lines"], natural, os.path.getsize(ref) if natural and os.path.exists(ref) else 0])
     kf = f"{out}/voice.key"
     if not (os.path.exists(kf) and open(kf).read() == key):
-        from kokoro_onnx import Kokoro
-        k = Kokoro("models/kokoro-v1.0.onnx", "models/voices-v1.0.bin")
+        if natural:
+            os.makedirs(f"{out}/v", exist_ok=True); json.dump(les["lines"], open(f"{out}/v/lines.json", "w"))
+            subprocess.run([".venv-voice/bin/python", "kit/speak.py", f"{out}/v/lines.json", f"{out}/v"], check=True)
+            say = lambda ln: sf.read(f"{out}/v/{ln['id']}.wav")
+        else:   # quick draft voice, for timing and stills only
+            from kokoro_onnx import Kokoro
+            k = Kokoro("models/kokoro-v1.0.onnx", "models/voices-v1.0.bin")
+            say = lambda ln: k.create(ln["text"], voice="am_michael", speed=1.0, lang="en-us")
         V, t, tl = [np.zeros(int(.5 * SR))], .5, {}
         for ln in les["lines"]:
-            a, sr = k.create(ln["text"], voice=les.get("voice", "am_michael"), speed=les.get("speed", 1.04), lang="en-us")
+            a, sr = say(ln)
             i = np.where(abs(a) > .01)[0]; a = a[max(0, i[0] - 400):i[-1] + 2000]
             n = int(len(a) * SR / sr); a = np.interp(np.arange(n) * sr / SR, np.arange(len(a)), a)
             tl[ln["id"]] = dict(t=round(t, 3), d=round(n / SR, 3), x=ln["text"])
@@ -105,8 +113,10 @@ def sound(out, dur, events, seed):
         elif kind == "whoosh":
             m = int(.65 * SR); add(X, np.convolve(rng.normal(size=m), np.ones(24) / 24, "same") * np.sin(np.pi * np.arange(m) / m) ** 2, t, .3)
         else: sys.exit(f"unknown sound {kind}")
-    e = np.convolve(abs(V[::480]) > .02, np.ones(30) / 30, "same"); d = 1 - .55 * np.clip(np.interp(np.arange(N), np.arange(len(e)) * 480, e) * 1.5, 0, 1)
-    mix = V + M * .24 * d + X * .55 * (.45 + .55 * d); f = int(1.0 * SR); mix[-f:] *= np.linspace(1, 0, f)
+    e = np.convolve(abs(V[::480]) > .02, np.ones(30) / 30, "same"); d = 1 - .6 * np.clip(np.interp(np.arange(N), np.arange(len(e)) * 480, e) * 1.5, 0, 1)
+    mix = V + M * .11 * d + X * .3 * (.4 + .6 * d)
+    on = abs(V) > .02; r = lambda x: 20 * np.log10(np.sqrt((x[on] ** 2).mean()) + 1e-9)
+    print(f"voice is {r(V) - r(mix - V):.1f} dB above music and effects"); f = int(1.0 * SR); mix[-f:] *= np.linspace(1, 0, f)
     sf.write(f"{out}/mix.wav", mix / max(1, abs(mix).max() / .95), SR)
 
 

@@ -20,9 +20,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - uses: actions/cache@v4
-        with: {path: models, key: kokoro-v1.0}
+        with:
+          path: |
+            models
+            ~/.cache/huggingface
+          key: voices-v2
       - name: Tools and voice model
-        run: bash tools/setup.sh
+        run: bash tools/setup.sh && bash tools/setup_voice.sh
       - name: Build and upload
         env:
           YT_TOKEN_ZEROTOPHD: ${{ secrets.YT_TOKEN_ZEROTOPHD }}

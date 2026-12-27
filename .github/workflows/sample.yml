@@ -1,0 +1,29 @@
+# Speaks one lesson with the natural voice and puts the result on the branch "samples" (nothing goes to YouTube).
+name: Voice sample
+on:
+  push:
+    branches: [main]
+    paths: ["voice/**", "kit/speak.py", ".github/workflows/sample.yml"]
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            models
+            ~/.cache/huggingface
+          key: voices-v2
+      - run: bash tools/setup.sh && bash tools/setup_voice.sh
+      - run: VOICE=natural python3 kit/build.py S1.01-what-is-a-computer
+      - name: Save on the samples branch
+        run: |
+          mkdir /tmp/s && cp out/S1.01-what-is-a-computer/final.mp4 out/S1.01-what-is-a-computer/voice.wav /tmp/s/
+          cd /tmp/s && git init -q -b samples && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "Voice sample"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" samples

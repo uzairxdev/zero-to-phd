@@ -6,7 +6,7 @@
 Without the YT_TOKEN_ZEROTOPHD secret the video is only built (it is kept as a workflow artifact) and stays "ready".
 """
 import datetime, glob, json, os, subprocess, sys
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT); sys.path.insert(0, ROOT)
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT); os.environ["VOICE"] = "natural"; sys.path.insert(0, ROOT)
 from upload_youtube import upload
 want = {"ready", "failed"} if os.environ.get("RETRY") == "true" else {"ready"}; bad = []
 for p in sorted(glob.glob("lessons/*/lesson.json")):
