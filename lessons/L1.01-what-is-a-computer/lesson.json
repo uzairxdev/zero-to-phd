@@ -13,7 +13,7 @@
   "computer science basics",
   "zero to phd"
  ],
- "status": "ready",
+ "status": "uploaded",
  "lines": [
   {
    "id": "h1",
@@ -882,5 +882,7 @@
    "Recap"
   ]
  ],
- "tail": 1.6
+ "tail": 1.6,
+ "url": "https://youtu.be/IrAzVEGYm2g",
+ "published_at": "2026-12-27T10:00:00-05:00"
 }
