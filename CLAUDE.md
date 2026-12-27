@@ -9,6 +9,11 @@ YouTube channel **Zero to PhD** (@ZeroToPhD, `UCKsTUwkFS5TnF_tuR2YveWw`): a comp
 - Pushing a lesson with `"status": "ready"` to `main` makes GitHub Actions build and upload it. Never upload from a session.
 - Model to copy for quality: `lessons/L1.01-what-is-a-computer` and `lessons/S1.01-what-is-a-computer`.
 
+## Voice
+- The published voice is Chatterbox, made on GitHub Actions (`VOICE=natural`), which checks every line with Whisper. `voice/narrator.wav` is Uzair's own voice, recorded and given by him for this channel. Never use anyone else's voice there.
+- Sessions build with a quick draft voice, so exact times differ from the published video: always sync with `S(...)`, never with fixed seconds, and keep Shorts under 50 s in draft.
+- Uzair wants the music quiet: keep the voice at least 20 dB above it (build.py prints this).
+
 ## Teaching
 - One idea per lesson. Open with a question a beginner would ask. One everyday comparison, then the correct term, then a worked example on screen, a 3-point recap, one small thing to try, and the name of the next lesson.
 - Use only ideas from earlier lessons. Simple English, short sentences. From Level 5, add a clearly marked deeper part with notation.
