@@ -26,6 +26,15 @@ YouTube channel **Zero to PhD** (@ZeroToPhD, `UCKsTUwkFS5TnF_tuR2YveWw`): a comp
 - Everything is original. No brands, logos, known characters, real people's likenesses, or copied scripts.
 - Sync to speech with `S('line','word')`. Text at least 42 px (long) or 72 px (Short). Shorts keep y 1420-1920 free for captions and the YouTube buttons.
 
+## Titles, thumbnails, descriptions (approved by Uzair, 2026-12-27)
+- Style to match: `brand/thumbnails-approved.jpg`, code in `brand/thumbs.js` (helpers `HO`, `BG`, `RAYS`, `ARROW`). Copy what you need into the lesson's `thumb()`.
+- Thumbnail: one big object, 2-4 words in huge outlined letters, strong contrast, a question or tension in the picture. No lesson number. Keep the bottom-right corner free for YouTube's time label. Each lesson gets a new scene, never the same layout recoloured.
+- Title: curiosity first, under 60 characters, true to the video. No "Lesson N" or "Complete Guide"; the lesson number goes in the description.
+- The video must answer the thumbnail's question early.
+- Description: first two lines are the hook plus the words people search for, then chapters, then "Zero to PhD, Level X, Lesson Y" and the next lesson.
+- **Lesson L1.01, before it is set to "ready":** title "There's a Computer Hiding in Your Washing Machine", thumbnail `TH.wash()`. L1.08 uses `TH.ram()`, title "Why Your Computer Forgets Everything When It Turns Off". L1.15 uses `TH.power()`, title "You Press the Power Button. Then What?".
+- Custom thumbnails and videos over 15 minutes need the channel's phone verification (YouTube Studio, Settings, Channel, Feature eligibility, Intermediate features). Check with Uzair that it is done before the first long upload.
+
 ## Every lesson must pass, before "ready"
 1. Open `stills.jpg` and look at every frame: no overlaps, nothing cut off, nothing empty for more than a second, no wrong facts in the drawings.
 2. `python3 kit/build.py <lesson>` finishes without CHECK FAILED.
