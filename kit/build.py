@@ -154,11 +154,13 @@ def main():
         subprocess.run(f"ffmpeg -v error -y -i {out}/t.jpg -vf scale=1280:720 -q:v 2 {out}/thumb.jpg".split(), check=True)
     pg.close(); sound(out, dur, ev, sum(map(ord, name)))
     gain = -14 - loud(f"{out}/mix.wav")[0]
-    for _ in range(4):   # the limiter eats some level, so measure and correct
+    lim = .79
+    for _ in range(7):   # the limiter eats some level and AAC adds small overshoots, so measure and correct both
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-i", f"{out}/list.txt", "-i", f"{out}/mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-                        "-af", f"volume={gain:.2f}dB,aresample=192000,alimiter=limit=0.79:attack=3:release=60:level=false,aresample=48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"{out}/final.mp4"], check=True)
+                        "-af", f"volume={gain:.2f}dB,aresample=192000,alimiter=limit={lim:.3f}:attack=3:release=60:level=false,aresample=48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"{out}/final.mp4"], check=True)
         I, P = loud(f"{out}/final.mp4")
-        if abs(I + 14) < .4: break
+        if abs(I + 14) < .4 and P <= -.8: break
+        if P > -.8: lim *= 10 ** ((-1.1 - P) / 20)
         gain += -14 - I
     d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f"{out}/final.mp4"], capture_output=True, text=True).stdout)
     print(f"final.mp4 {d:.1f}s {I} LUFS peak {P}")
