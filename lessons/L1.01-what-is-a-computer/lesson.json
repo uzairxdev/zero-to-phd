@@ -13,7 +13,7 @@
   "computer science basics",
   "zero to phd"
  ],
- "status": "ready",
+ "status": "failed",
  "lines": [
   {
    "id": "h1",
@@ -884,5 +884,6 @@
  ],
  "tail": 1.6,
  "url": "https://youtu.be/IrAzVEGYm2g",
- "published_at": "2026-12-27T10:00:00-05:00"
+ "published_at": "2026-12-27T10:00:00-05:00",
+ "error": "CHECK FAILED: length, loudness or peak is off\n"
 }
