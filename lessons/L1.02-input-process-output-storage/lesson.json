@@ -1,0 +1,835 @@
+{
+ "level": 1,
+ "lesson": 2,
+ "format": "long",
+ "title": "You Tap a Heart. What Happens Inside Your Phone?",
+ "description": "You tap a heart on a photo and it turns red in a blink. What actually happens inside the computer in that moment?\nInput, processing, output and storage explained from zero: the four jobs of every computer, with a post office, a vending machine, a game and real numbers.\n\n{chapters}\n\nTry it: pick one machine at home. Name its input, its processing, its output and where it stores something. Tell us in the comments.\n\nZero to PhD, Level 1, Lesson 2. Next lesson: a short history of computers.\nA complete computer course, from the very first lesson to research level. The animation is drawn in code and the narrator is an AI voice.\n\n#computerscience #computerbasics #inputoutput",
+ "tags": [
+  "input process output storage",
+  "how a computer works",
+  "computer basics",
+  "input and output devices",
+  "what is storage",
+  "computer course for beginners",
+  "zero to phd"
+ ],
+ "status": "ready",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "You tap a heart on a photo. A moment later, the heart turns red.",
+   "pause": 0.5
+  },
+  {
+   "id": "h2",
+   "text": "That took less than a blink. But a lot happened inside your phone in that moment.",
+   "pause": 0.6
+  },
+  {
+   "id": "h3",
+   "text": "Your tap went in. Something decided what it meant. The picture on the screen changed. And somewhere, the fact that you liked it was written down.",
+   "pause": 0.62
+  },
+  {
+   "id": "h4",
+   "text": "Those are the four jobs of every computer. In this lesson we learn them completely, from the very beginning: input, processing, output and storage. You only need what you learned in the first lesson.",
+   "pause": 2.9
+  },
+  {
+   "id": "p1",
+   "text": "Last time we said that a computer is a machine that follows instructions. Today we look at how the work flows through it.",
+   "pause": 0.6
+  },
+  {
+   "id": "p2",
+   "text": "To see it clearly, picture a small post office in a town.",
+   "pause": 0.6
+  },
+  {
+   "id": "p3",
+   "text": "People drop letters into a slot in the wall. That is where everything comes in.",
+   "pause": 0.62
+  },
+  {
+   "id": "p4",
+   "text": "Inside, a clerk reads each address and sorts the letters into pigeonholes. That is where the work happens.",
+   "pause": 0.62
+  },
+  {
+   "id": "p5",
+   "text": "Then a bag is carried out of the door and delivered. That is where things go out.",
+   "pause": 0.62
+  },
+  {
+   "id": "p6",
+   "text": "And at the back there are shelves, where parcels wait until someone comes to collect them. That is where things are kept.",
+   "pause": 1.0
+  },
+  {
+   "id": "p7",
+   "text": "Now forget the building and keep the four jobs. Something comes in. Work is done. Something goes out. And some things are kept. A computer is exactly this, built from electronics instead of bricks.",
+   "pause": 2.9
+  },
+  {
+   "id": "i1",
+   "text": "Let us start at the slot. Input is anything that goes into a computer from the outside.",
+   "pause": 0.62
+  },
+  {
+   "id": "i2",
+   "text": "A computer cannot see your finger or hear your voice. It can only work with electrical signals. So every input device has one job: to turn something from the real world into a signal the computer can use.",
+   "pause": 0.7
+  },
+  {
+   "id": "i3",
+   "text": "A keyboard turns a pressed key into a code for that key. A mouse turns its movement into small steps: left, right, up and down.",
+   "pause": 0.62
+  },
+  {
+   "id": "i4",
+   "text": "A touchscreen feels where your finger is. A microphone turns sound into a signal. A camera measures the light that reaches millions of tiny dots, called pixels.",
+   "pause": 0.62
+  },
+  {
+   "id": "i5",
+   "text": "Input does not always come from a person. A thermometer in a greenhouse sends the temperature. A button in a lift sends a request. Another computer can send a message too.",
+   "pause": 0.62
+  },
+  {
+   "id": "i6",
+   "text": "Whatever the source, what arrives is numbers. Remember, to a computer everything is zeros and ones. The raw things that come in are called data.",
+   "pause": 0.7
+  },
+  {
+   "id": "i7",
+   "text": "Data is only raw material. The number thirty-eight means nothing alone. But when you know it is the temperature in a classroom, in degrees, it becomes information. Data plus meaning is information.",
+   "pause": 2.9
+  },
+  {
+   "id": "e1",
+   "text": "Let us look closer at one input, because it shows an important idea. How does a camera turn a scene into numbers?",
+   "pause": 0.62
+  },
+  {
+   "id": "e2",
+   "text": "The camera has a grid of tiny light sensors, one for each pixel. Each sensor measures how much light reaches it.",
+   "pause": 0.62
+  },
+  {
+   "id": "e3",
+   "text": "Each pixel is saved as three numbers: how much red light, how much green and how much blue. Mixing those three lights gives every colour you can see.",
+   "pause": 0.62
+  },
+  {
+   "id": "e4",
+   "text": "A picture that is 1920 pixels wide and 1080 tall has about two million pixels. With three numbers each, that is more than six million numbers for a single picture.",
+   "pause": 0.7
+  },
+  {
+   "id": "e5",
+   "text": "So a photo is nothing but a very long list of numbers. And once it is numbers, the computer can process it. To make the photo brighter, it can simply add a little to every number.",
+   "pause": 2.9
+  },
+  {
+   "id": "c1",
+   "text": "Now the clerk. Processing means doing something with the data, by following instructions.",
+   "pause": 0.62
+  },
+  {
+   "id": "c2",
+   "text": "In a computer, the part that does this is called the processor, or the CPU. We will open it up properly in lesson seven. For now you only need one idea.",
+   "pause": 0.62
+  },
+  {
+   "id": "c3",
+   "text": "The processor can only do very small steps. Add two numbers. Compare two numbers. Copy a number from one place to another. That is nearly all it does.",
+   "pause": 0.62
+  },
+  {
+   "id": "c4",
+   "text": "So how can it do big things, like play a film? Because it does these small steps incredibly fast. A modern processor does billions of steps every second.",
+   "pause": 0.7
+  },
+  {
+   "id": "c5",
+   "text": "Let us feel how big that is. Suppose you did one step every second. A billion steps would take you almost thirty-two years. The processor does them in about a second.",
+   "pause": 1.0
+  },
+  {
+   "id": "c6",
+   "text": "The instructions that tell the processor what to do are called the program. Change the program, and the same machine does a different job. A calculator program adds. A game program moves a character.",
+   "pause": 0.62
+  },
+  {
+   "id": "c7",
+   "text": "So processing is where input turns into something new. It adds, sorts, compares, decides and changes. It is the working part. But remember: it only follows steps. The meaning comes from the people who wrote the program.",
+   "pause": 2.9
+  },
+  {
+   "id": "o1",
+   "text": "Next, the bag going out of the door. Output is what the computer gives back to the world.",
+   "pause": 0.62
+  },
+  {
+   "id": "o2",
+   "text": "The most common output is the screen. It turns numbers into light. Every pixel on it is told which colour to be.",
+   "pause": 0.62
+  },
+  {
+   "id": "o3",
+   "text": "A speaker turns numbers into sound, by moving a thin cone that shakes the air. A printer turns numbers into ink on paper.",
+   "pause": 0.62
+  },
+  {
+   "id": "o4",
+   "text": "Output can also be movement. The motor in a robot arm. The drum of a washing machine. A lamp that switches on, or a door that unlocks.",
+   "pause": 0.62
+  },
+  {
+   "id": "o5",
+   "text": "And output can be a message to another computer. When you send a message to a friend, the output of your phone becomes the input of theirs.",
+   "pause": 1.0
+  },
+  {
+   "id": "o6",
+   "text": "That is an important idea. Computers pass work along, and the output of one becomes the input of the next. A whole city of machines can work like a chain of post offices.",
+   "pause": 2.9
+  },
+  {
+   "id": "s1",
+   "text": "The last job is storage: the shelves at the back of the post office.",
+   "pause": 0.62
+  },
+  {
+   "id": "s2",
+   "text": "Storage keeps data for later, even when the computer is switched off. Your photos, your songs, your homework, and even the programs themselves all wait in storage.",
+   "pause": 0.62
+  },
+  {
+   "id": "s3",
+   "text": "Storage devices have names you may know. A hard disk. An SSD, which is a solid state drive. A memory card. A USB stick.",
+   "pause": 0.62
+  },
+  {
+   "id": "s4",
+   "text": "One photo from a phone takes a few megabytes. Even so, a phone can keep thousands of them, because storage is big.",
+   "pause": 0.7
+  },
+  {
+   "id": "s5",
+   "text": "There is one more place that holds data. It is called memory, or RAM. It is the computer's desk, where it keeps what it is working on right now. Memory forgets everything when the power goes off. It gets a whole lesson, number eight.",
+   "pause": 0.8
+  },
+  {
+   "id": "s5b",
+   "text": "Why do we need both memory and storage? Because they are good at different things. Memory is very fast, but small, and it forgets. Storage is slower, but huge, and it keeps things.",
+   "pause": 0.62
+  },
+  {
+   "id": "s5c",
+   "text": "So when you open a photo, the computer copies it from the shelf to the desk. The processor works on it there, and the screen shows it. When you close it, the desk is cleared, but the original stays safe on the shelf.",
+   "pause": 0.8
+  },
+  {
+   "id": "s6",
+   "text": "So storage is for keeping. Memory is for working. For now, remember that storage is the one that stays.",
+   "pause": 2.9
+  },
+  {
+   "id": "a1",
+   "text": "Let us follow one key press all the way through. You press the letter A on a keyboard.",
+   "pause": 0.6
+  },
+  {
+   "id": "a2",
+   "text": "Input: the keyboard does not send a picture of the letter. It sends a number. For a capital A, the number is sixty-five. Every letter has its own number, as you saw in the first lesson.",
+   "pause": 0.62
+  },
+  {
+   "id": "a3",
+   "text": "Processing: the program that is running, say a notepad, receives sixty-five. It decides: this is a letter, so add it to the text, and find the shape of an A in the font.",
+   "pause": 0.62
+  },
+  {
+   "id": "a4",
+   "text": "Output: the screen lights the right pixels, and an A appears where the little blinking line was. All this takes a tiny fraction of a second, so it feels instant.",
+   "pause": 0.62
+  },
+  {
+   "id": "a5",
+   "text": "Storage: nothing is saved yet. The letter is only in memory, on the desk. If the power failed now, it would be gone. Only when you press save does the notepad write the text to storage.",
+   "pause": 2.9
+  },
+  {
+   "id": "w1",
+   "text": "Now a worked example, with real numbers. A teacher wants the average of three test marks.",
+   "pause": 0.6
+  },
+  {
+   "id": "w2",
+   "text": "The marks are seventy, eighty and ninety.",
+   "pause": 0.6
+  },
+  {
+   "id": "w3",
+   "text": "Input: the teacher types the three numbers on the keyboard.",
+   "pause": 0.6
+  },
+  {
+   "id": "w4",
+   "text": "Processing: the computer follows a tiny program. First, add the numbers. Seventy plus eighty is one hundred and fifty. Plus ninety makes two hundred and forty.",
+   "pause": 0.6
+  },
+  {
+   "id": "w5",
+   "text": "Then divide by how many marks there are, which is three. Two hundred and forty divided by three is eighty.",
+   "pause": 0.6
+  },
+  {
+   "id": "w6",
+   "text": "Output: the screen shows the number eighty.",
+   "pause": 0.6
+  },
+  {
+   "id": "w7",
+   "text": "Storage: the computer saves the result in a file, so that tomorrow the teacher can open it again without typing everything.",
+   "pause": 0.8
+  },
+  {
+   "id": "w8",
+   "text": "Here is the same job written in a real programming language called Python. You do not need to learn it yet. Just notice that you can find all four jobs in it.",
+   "pause": 0.7
+  },
+  {
+   "id": "w9",
+   "text": "Four lines, one for each job. The numbers come in, the average is worked out, the answer is shown, and it is saved to a file. We ran this code for real, and it prints eighty.",
+   "pause": 0.8
+  },
+  {
+   "id": "w10",
+   "text": "Your turn! Pause the video, and find the average of sixty, seventy and eighty.",
+   "pause": 5.0
+  },
+  {
+   "id": "w11",
+   "text": "Did you get seventy? Add them to get two hundred and ten, then divide by three. Two hundred and ten divided by three is seventy.",
+   "pause": 2.9
+  },
+  {
+   "id": "r1",
+   "text": "Processing is not only arithmetic. It can also decide. Let us see this with a room heater that has a thermostat.",
+   "pause": 0.6
+  },
+  {
+   "id": "r2",
+   "text": "Input: a sensor measures the room temperature. Say it reads eighteen degrees.",
+   "pause": 0.6
+  },
+  {
+   "id": "r3",
+   "text": "The person has set the target to twenty degrees. That setting was saved earlier, in storage.",
+   "pause": 0.62
+  },
+  {
+   "id": "r4",
+   "text": "Processing: the program compares two numbers. Is eighteen less than twenty? Yes. So the decision is: heat.",
+   "pause": 0.62
+  },
+  {
+   "id": "r5",
+   "text": "Output: the program switches the heater on. A few minutes later the sensor reads twenty-one. Now the program asks again. Is twenty-one less than twenty? No. So it switches the heater off.",
+   "pause": 0.62
+  },
+  {
+   "id": "r6",
+   "text": "This pattern is called if and else. If the room is too cold, heat. Otherwise, stop. Almost every program is built from small decisions like this, repeated again and again.",
+   "pause": 2.9
+  },
+  {
+   "id": "v1",
+   "text": "One more machine, to practise: a vending machine that sells snacks.",
+   "pause": 0.6
+  },
+  {
+   "id": "v2",
+   "text": "Input: you push in coins and press the button for a snack, say number four.",
+   "pause": 0.6
+  },
+  {
+   "id": "v3",
+   "text": "Processing: the small computer inside adds up the coins. Is it enough? Is the snack in stock? If yes, it decides to give you the snack. If not, it decides to give the coins back.",
+   "pause": 0.62
+  },
+  {
+   "id": "v4",
+   "text": "Output: a motor turns a spiral, the snack falls down, and the change drops into the tray. A small screen says thank you.",
+   "pause": 0.62
+  },
+  {
+   "id": "v5",
+   "text": "Storage: a machine like this keeps a count of how many snacks are left and how much money it has taken. That count has to survive a power cut, so it is kept in storage.",
+   "pause": 0.8
+  },
+  {
+   "id": "v6",
+   "text": "A different machine. The same four jobs.",
+   "pause": 2.9
+  },
+  {
+   "id": "b1",
+   "text": "Let us try one more everyday machine: the gate that opens when you tap a bus card.",
+   "pause": 0.6
+  },
+  {
+   "id": "b2",
+   "text": "Input: you tap the card. The reader picks up the card's number, and the machine finds out how much you have left. Say you have fifty credits.",
+   "pause": 0.62
+  },
+  {
+   "id": "b3",
+   "text": "Processing: the fare is twenty. The program asks, is fifty at least twenty? Yes. So it subtracts. Fifty minus twenty is thirty.",
+   "pause": 0.62
+  },
+  {
+   "id": "b4",
+   "text": "If you only had ten, the answer would be no. The gate would stay shut, and nothing would be taken from your card.",
+   "pause": 0.62
+  },
+  {
+   "id": "b5",
+   "text": "Output: the gate opens, a short beep sounds, and the screen shows thirty.",
+   "pause": 0.62
+  },
+  {
+   "id": "b6",
+   "text": "Storage: the new balance, thirty, is written back, so the next tap starts from thirty and not from fifty. Without that last step, the card would never run out.",
+   "pause": 2.9
+  },
+  {
+   "id": "u1",
+   "text": "One more, with a twist: a lift in a tall building.",
+   "pause": 0.6
+  },
+  {
+   "id": "u2",
+   "text": "Input: you press the button for floor five. The lift is on floor two.",
+   "pause": 0.62
+  },
+  {
+   "id": "u3",
+   "text": "Processing: the program compares floor five with floor two. Five is bigger, so the lift must go up. It also keeps a list of every button pressed, so nobody is forgotten.",
+   "pause": 0.62
+  },
+  {
+   "id": "u4",
+   "text": "Output: the motor pulls the lift up, the display counts three, four, five, and the door opens.",
+   "pause": 0.62
+  },
+  {
+   "id": "u5",
+   "text": "Storage: the building's settings, like which floors exist and how fast to go, are stored, so they are still there after a power cut.",
+   "pause": 0.8
+  },
+  {
+   "id": "u6",
+   "text": "That makes five machines, and the same four jobs in each. Now you can look at any machine and ask the four questions.",
+   "pause": 2.9
+  },
+  {
+   "id": "g1",
+   "text": "Now a bigger example: a simple game on a phone, where a little robot jumps over rocks.",
+   "pause": 0.6
+  },
+  {
+   "id": "g2",
+   "text": "Input: you tap the screen. The phone senses the tap and tells the game.",
+   "pause": 0.6
+  },
+  {
+   "id": "g3",
+   "text": "Processing: the game program asks, is the robot on the ground? If yes, it gives the robot an upward speed. Then it moves the robot a tiny bit, and checks if it touched a rock.",
+   "pause": 0.62
+  },
+  {
+   "id": "g4",
+   "text": "Output: the screen draws the robot a little higher, the speaker plays a jump sound, and the phone may even buzz.",
+   "pause": 0.62
+  },
+  {
+   "id": "g5",
+   "text": "Storage: when you hit a rock, the game compares your score with your best score. If yours is higher, it saves the new best score, so it is still there tomorrow.",
+   "pause": 0.8
+  },
+  {
+   "id": "g6",
+   "text": "Same four jobs. A different program. That is why one machine can be a calculator, a game and a camera.",
+   "pause": 2.9
+  },
+  {
+   "id": "f1",
+   "text": "Let us follow one more journey: a message from your phone to a friend's phone.",
+   "pause": 0.6
+  },
+  {
+   "id": "f2",
+   "text": "Input: you type the words, and press send.",
+   "pause": 0.6
+  },
+  {
+   "id": "f3",
+   "text": "Processing: your phone changes the words into numbers, and adds the address of your friend.",
+   "pause": 0.62
+  },
+  {
+   "id": "f4",
+   "text": "Output: the phone sends the numbers out through the air, as radio waves, to the nearest tower or router.",
+   "pause": 0.62
+  },
+  {
+   "id": "f5",
+   "text": "The message then passes through other computers. Each one takes it in as input, processes it, and sends it on as output.",
+   "pause": 0.62
+  },
+  {
+   "id": "f6",
+   "text": "At the end, your friend's phone takes it in as input, turns the numbers back into words, and shows them as output. And both phones keep a copy of the chat in storage.",
+   "pause": 2.9
+  },
+  {
+   "id": "l1",
+   "text": "There is one more thing. These four jobs do not happen only once. They happen again and again, in a loop.",
+   "pause": 0.62
+  },
+  {
+   "id": "l2",
+   "text": "In the game, the computer looks for input, does its processing, and draws the screen, over and over. Many screens redraw sixty times every second.",
+   "pause": 0.62
+  },
+  {
+   "id": "l3",
+   "text": "So each turn of the loop gets only about one sixtieth of a second. In that tiny time it must read your taps, move everything, and draw the whole picture again.",
+   "pause": 0.62
+  },
+  {
+   "id": "l4",
+   "text": "When it all fits in the time, the picture looks smooth, as if it moved. A film works the same way: still pictures shown fast enough to look like motion.",
+   "pause": 2.9
+  },
+  {
+   "id": "t1",
+   "text": "Some parts do more than one job, and this confuses beginners. So let us sort them out.",
+   "pause": 0.62
+  },
+  {
+   "id": "t2",
+   "text": "A touchscreen is an input device, because it feels your finger. And it is an output device, because it shows the picture. One part, two jobs.",
+   "pause": 0.62
+  },
+  {
+   "id": "t3",
+   "text": "A storage drive works both ways too. When a computer saves a file, that is writing to storage. When it opens a file, that is reading from storage.",
+   "pause": 0.62
+  },
+  {
+   "id": "t4",
+   "text": "And the Wi-Fi chip that connects you to the internet sends data out, and brings data in.",
+   "pause": 0.62
+  },
+  {
+   "id": "t5",
+   "text": "So the rule is not what a part looks like. The rule is which way the data is moving at that moment.",
+   "pause": 2.9
+  },
+  {
+   "id": "n1",
+   "text": "You might wonder why a computer is split into these four jobs at all. There is a good reason.",
+   "pause": 0.6
+  },
+  {
+   "id": "n2",
+   "text": "When the jobs are separate, you can improve one without touching the others. Plug in a bigger screen, and the processor does not change.",
+   "pause": 0.62
+  },
+  {
+   "id": "n3",
+   "text": "Swap a slow keyboard for a faster one, or a small drive for a big drive, and everything else works as before.",
+   "pause": 0.62
+  },
+  {
+   "id": "n4",
+   "text": "Engineers use this idea everywhere. Split a big problem into parts with clear jobs, so each part can be built, tested and replaced on its own. You will meet this idea again and again in this course.",
+   "pause": 2.9
+  },
+  {
+   "id": "m1",
+   "text": "Here is a good way to prove that all four jobs are needed. Take one away, and see what happens.",
+   "pause": 0.6
+  },
+  {
+   "id": "m2",
+   "text": "Without input, the computer is deaf and blind. It can only repeat what it already knows, and it can never hear what you want.",
+   "pause": 0.62
+  },
+  {
+   "id": "m3",
+   "text": "Without processing, it is just a box of wires. Data goes in, and nothing happens.",
+   "pause": 0.62
+  },
+  {
+   "id": "m4",
+   "text": "Without output, it may do wonderful work in secret, but nobody can ever see the answer.",
+   "pause": 0.62
+  },
+  {
+   "id": "m5",
+   "text": "And without storage, it works, but it forgets everything when you turn it off, so every morning starts from nothing.",
+   "pause": 2.9
+  },
+  {
+   "id": "x1",
+   "text": "Now let us fix three common mistakes.",
+   "pause": 0.6
+  },
+  {
+   "id": "x2",
+   "text": "Mistake one: thinking the screen is the computer. The screen only shows output. A computer without a screen still works. The computer inside a traffic light has no screen at all.",
+   "pause": 0.62
+  },
+  {
+   "id": "x3",
+   "text": "Mistake two: mixing up memory and storage. Memory is the desk, and it forgets when the power goes off. Storage is the shelf, and it keeps things.",
+   "pause": 0.62
+  },
+  {
+   "id": "x4",
+   "text": "Mistake three: believing the computer understands what it processes. It does not know that your photo shows your friend. It follows steps on numbers. The meaning comes from us.",
+   "pause": 2.9
+  },
+  {
+   "id": "q1",
+   "text": "Quiz time! Say the answer out loud before the card turns. Is it input, processing, output or storage?",
+   "pause": 0.8
+  },
+  {
+   "id": "q2",
+   "text": "Question one. A microphone.",
+   "pause": 2.4
+  },
+  {
+   "id": "q3",
+   "text": "Input. It brings sound into the computer.",
+   "pause": 0.7
+  },
+  {
+   "id": "q4",
+   "text": "Question two. A speaker.",
+   "pause": 2.4
+  },
+  {
+   "id": "q5",
+   "text": "Output. It sends sound out.",
+   "pause": 0.7
+  },
+  {
+   "id": "q6",
+   "text": "Question three. A USB stick.",
+   "pause": 2.4
+  },
+  {
+   "id": "q7",
+   "text": "Storage. It keeps files, even with the power off.",
+   "pause": 0.7
+  },
+  {
+   "id": "q8",
+   "text": "Question four. The processor, also called the CPU.",
+   "pause": 2.4
+  },
+  {
+   "id": "q9",
+   "text": "Processing. It follows the instructions.",
+   "pause": 0.7
+  },
+  {
+   "id": "q10",
+   "text": "Question five. A sensor that sends the temperature of a greenhouse.",
+   "pause": 2.4
+  },
+  {
+   "id": "q11",
+   "text": "Input again. A sensor is an input device.",
+   "pause": 0.7
+  },
+  {
+   "id": "qa",
+   "text": "Question six. A printer.",
+   "pause": 2.4
+  },
+  {
+   "id": "qb",
+   "text": "Output. It puts the result on paper.",
+   "pause": 0.7
+  },
+  {
+   "id": "qc",
+   "text": "Question seven. A camera.",
+   "pause": 2.4
+  },
+  {
+   "id": "qd",
+   "text": "Input. It brings in light, as numbers.",
+   "pause": 0.7
+  },
+  {
+   "id": "qe",
+   "text": "Question eight. A hard disk.",
+   "pause": 2.4
+  },
+  {
+   "id": "qf",
+   "text": "Storage. It keeps files, even with the power off.",
+   "pause": 0.7
+  },
+  {
+   "id": "qg",
+   "text": "Question nine. A lamp that switches on.",
+   "pause": 2.4
+  },
+  {
+   "id": "qh",
+   "text": "Output. It is light, sent out into the room.",
+   "pause": 0.7
+  },
+  {
+   "id": "q12",
+   "text": "Question ten. A touchscreen.",
+   "pause": 2.4
+  },
+  {
+   "id": "q13",
+   "text": "Both! It is input when it feels your finger, and output when it shows the picture. Great work!",
+   "pause": 2.9
+  },
+  {
+   "id": "z0",
+   "text": "Let us recap what we learned.",
+   "pause": 0.6
+  },
+  {
+   "id": "z1",
+   "text": "One. Input is how data gets in: keyboards, touchscreens, microphones, cameras and sensors.",
+   "pause": 0.7
+  },
+  {
+   "id": "z2",
+   "text": "Two. Processing follows instructions on the data, billions of small steps every second, and output shows or sends the result.",
+   "pause": 0.7
+  },
+  {
+   "id": "z3",
+   "text": "Three. Storage keeps data when the power is off. Memory is only the desk.",
+   "pause": 1.0
+  },
+  {
+   "id": "y1",
+   "text": "Here is one small thing to try. Pick one machine at home: a phone, a TV remote or a microwave. Name its input, its processing, its output, and where it stores something. Tell us in the comments.",
+   "pause": 0.8
+  },
+  {
+   "id": "y2",
+   "text": "In the next lesson we look back in time: a short history of computers, from the first counting tools to the phone in your pocket. See you there.",
+   "pause": 1.2
+  }
+ ],
+ "chapters": [
+  [
+   "h1",
+   "A tap you never think about"
+  ],
+  [
+   "p1",
+   "A post office, and a computer"
+  ],
+  [
+   "i1",
+   "Input: how things get in"
+  ],
+  [
+   "e1",
+   "How a camera makes numbers"
+  ],
+  [
+   "c1",
+   "Processing: where the work happens"
+  ],
+  [
+   "o1",
+   "Output: how results come out"
+  ],
+  [
+   "s1",
+   "Storage: what stays"
+  ],
+  [
+   "a1",
+   "Follow one key press"
+  ],
+  [
+   "w1",
+   "Worked example: an average"
+  ],
+  [
+   "r1",
+   "A thermostat decides"
+  ],
+  [
+   "v1",
+   "A vending machine"
+  ],
+  [
+   "b1",
+   "A bus card at the gate"
+  ],
+  [
+   "u1",
+   "A lift in a tall building"
+  ],
+  [
+   "g1",
+   "A game, step by step"
+  ],
+  [
+   "f1",
+   "A message on its journey"
+  ],
+  [
+   "l1",
+   "The loop that never stops"
+  ],
+  [
+   "t1",
+   "Parts that do two jobs"
+  ],
+  [
+   "n1",
+   "Why four separate jobs?"
+  ],
+  [
+   "m1",
+   "What if a job is missing?"
+  ],
+  [
+   "x1",
+   "Three common mistakes"
+  ],
+  [
+   "q1",
+   "Quiz: which job is it?"
+  ],
+  [
+   "z0",
+   "Recap"
+  ]
+ ],
+ "tail": 1.6
+}

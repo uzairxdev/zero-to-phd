@@ -1,0 +1,58 @@
+{
+ "level": 1,
+ "lesson": 2,
+ "format": "short",
+ "title": "32 Years of Work, Done by Your Phone in 1 Second #shorts",
+ "description": "One step per second: a billion steps would take almost 32 years. Your phone's processor does billions of tiny steps every second.\n\nLesson 2 of Zero to PhD, a computer course from the very beginning.\n\n#shorts #computerscience #learncomputers #howcomputerswork",
+ "tags": [
+  "how computers work",
+  "cpu speed",
+  "computer science",
+  "learn computers",
+  "zero to phd"
+ ],
+ "status": "ready",
+ "lines": [
+  {
+   "id": "q1",
+   "text": "If you did one step every second, how long would a billion steps take?",
+   "pause": 0.4
+  },
+  {
+   "id": "q2",
+   "text": "Almost thirty-two years.",
+   "pause": 0.5
+  },
+  {
+   "id": "q3",
+   "text": "Your phone's processor does that in about one second.",
+   "pause": 0.5
+  },
+  {
+   "id": "q4",
+   "text": "Its steps are tiny. Add. Compare. Copy. Nothing more.",
+   "pause": 0.5
+  },
+  {
+   "id": "q5",
+   "text": "But a tap goes in, gets processed, comes out on the screen, and is saved.",
+   "pause": 0.5
+  },
+  {
+   "id": "q6",
+   "text": "Input. Processing. Output. Storage. Four jobs, again and again, sixty times a second.",
+   "pause": 0.5
+  },
+  {
+   "id": "q7",
+   "text": "That is how a machine that only adds and compares can play your games.",
+   "pause": 0.45
+  },
+  {
+   "id": "q8",
+   "text": "Learn computers from zero, one lesson at a time.",
+   "pause": 0.2
+  }
+ ],
+ "tail": 1.0
+}
