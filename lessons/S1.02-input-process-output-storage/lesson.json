@@ -11,7 +11,7 @@
   "learn computers",
   "zero to phd"
  ],
- "status": "ready",
+ "status": "uploaded",
  "lines": [
   {
    "id": "q1",
@@ -54,5 +54,7 @@
    "pause": 0.2
   }
  ],
- "tail": 1.0
+ "tail": 1.0,
+ "url": "https://youtube.com/shorts/7CNgERqhEFY",
+ "published_at": "2026-12-31T16:00:00-05:00"
 }
