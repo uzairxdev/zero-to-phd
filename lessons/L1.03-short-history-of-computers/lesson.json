@@ -1,0 +1,617 @@
+{
+ "level": 1,
+ "lesson": 3,
+ "format": "long",
+ "title": "Who Really Invented the Computer? It's Not One Person",
+ "description": "Who invented the computer? Not one person. The real story starts with people who were called computers, a loom that wove flowers, a brass machine that was never finished, and a message that crashed after two letters.\nA short history of computers, from the abacus to the phone in your pocket, explained from zero.\n\n{chapters}\n\nTry it: ask an older person about the first computer they ever used, and tell us in the comments.\n\nZero to PhD, Level 1, Lesson 3. Next lesson: types of computers, from phones to supercomputers.\nA complete computer course, from the very first lesson to research level. The animation is drawn in code and the narrator is an AI voice.\n\n#computerscience #computerhistory #computerbasics",
+ "tags": [
+  "history of computers",
+  "who invented the computer",
+  "computer history for beginners",
+  "abacus",
+  "transistor",
+  "computer course for beginners",
+  "zero to phd"
+ ],
+ "status": "ready",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "Who invented the computer? Was it one clever person, in one year, in one room?",
+   "pause": 0.55
+  },
+  {
+   "id": "h2",
+   "text": "The honest answer is no. And the real story is better than that. It starts with people, gears, and a loom that weaves flowers.",
+   "pause": 0.55
+  },
+  {
+   "id": "h3",
+   "text": "Today we travel through thousands of years of ideas, one step at a time. By the end, you will know the big steps that led to the phone in your pocket, and why each one was needed.",
+   "pause": 0.8
+  },
+  {
+   "id": "p1",
+   "text": "First, a surprise. The word computer is very old. But for hundreds of years, a computer was not a machine. A computer was a person whose job was to compute.",
+   "pause": 0.6
+  },
+  {
+   "id": "p2",
+   "text": "Think of a clerk in a big room. She adds long columns of numbers by hand, checks them, and writes the answers in a book. Banks, ships, and observatories all hired people like this.",
+   "pause": 0.6
+  },
+  {
+   "id": "p3",
+   "text": "These people made mistakes. They got tired. And some numbers took months to work out. So people asked a simple question: can we build something that does the counting for us?",
+   "pause": 0.7
+  },
+  {
+   "id": "p4",
+   "text": "That question is the whole history of computers. Each new machine is an answer to it, and each answer leaves a new problem behind.",
+   "pause": 0.9
+  },
+  {
+   "id": "a1",
+   "text": "Let us begin with the oldest tool. Long before writing, people counted with their fingers, and then with marks. A shepherd might cut one notch in a stick for each sheep.",
+   "pause": 0.5
+  },
+  {
+   "id": "a2",
+   "text": "Notches work, but they get long. So people invented a tool with rows of beads or stones. You slide them to show a number. This is the abacus, and versions of it have been used for more than two thousand years, in many parts of the world.",
+   "pause": 0.5
+  },
+  {
+   "id": "a3",
+   "text": "An abacus does not calculate by itself. A person moves every bead. But it gave a big idea: a number can be kept in a physical thing, as positions that you can move and read.",
+   "pause": 0.5
+  },
+  {
+   "id": "a4",
+   "text": "Keep that idea. A number stored in a physical thing. We will meet it again, many times, in smaller and smaller forms.",
+   "pause": 0.9
+  },
+  {
+   "id": "m1",
+   "text": "Now jump to the year sixteen forty-two. A French teenager named Blaise Pascal watched his father add up taxes for hours. He wanted to help, so he built a machine.",
+   "pause": 0.5
+  },
+  {
+   "id": "m2",
+   "text": "It was a box of gears with a row of wheels. Each wheel had the digits zero to nine. You turned the wheels to enter a number, and the answer appeared in little windows. It could add and subtract.",
+   "pause": 0.5
+  },
+  {
+   "id": "m3",
+   "text": "The clever part is the carry. When you add seven and five on paper, you write two and carry one. In the box, when a wheel passes nine and goes back to zero, it nudges the next wheel one step. The carry happens by itself.",
+   "pause": 0.55
+  },
+  {
+   "id": "m4",
+   "text": "A few decades later, around sixteen seventy-three, the German thinker Gottfried Leibniz showed a machine that could also multiply and divide. The gears were harder to make, but the idea was the same: arithmetic done by turning metal.",
+   "pause": 0.5
+  },
+  {
+   "id": "m5a",
+   "text": "Let us do one sum the way the wheels do. Take fifty-eight plus sixty-seven. The ones wheel goes eight plus seven, which is fifteen. It shows five, and it passes nine, so it nudges the tens wheel by one.",
+   "pause": 0.5
+  },
+  {
+   "id": "m5b",
+   "text": "The tens wheel now adds five, six, and the nudge of one. That is twelve. It shows two, and nudges the hundreds wheel. The hundreds wheel shows one. The answer is one hundred twenty-five, and no person did the carrying.",
+   "pause": 0.5
+  },
+  {
+   "id": "m5",
+   "text": "These machines were wonderful, but each one did only what its gears allowed. To change the job, you had to build a new machine. Nobody could simply give it new instructions. Not yet.",
+   "pause": 0.9
+  },
+  {
+   "id": "j1",
+   "text": "The next step came from cloth. In eighteen oh four, a French weaver named Joseph Marie Jacquard showed a loom that could weave pictures, such as flowers and faces, all by itself.",
+   "pause": 0.5
+  },
+  {
+   "id": "j2",
+   "text": "How? The loom read cards with holes punched in them. Where there was a hole, a hook could rise and lift a thread. Where there was no hole, the thread stayed down. Each row of the cloth had its own card.",
+   "pause": 0.5
+  },
+  {
+   "id": "j3",
+   "text": "Look at what happened here. The pattern was no longer built into the gears. It was written on cards. Change the cards, and the same loom weaves a different picture.",
+   "pause": 0.5
+  },
+  {
+   "id": "j4",
+   "text": "This is the first time that a machine got its instructions from something you can swap. Holes and no holes. Yes and no. That will sound familiar when we reach the lesson on binary.",
+   "pause": 0.9
+  },
+  {
+   "id": "b1",
+   "text": "Now meet an English mathematician, Charles Babbage. In the eighteen twenties, he was tired of the mistakes in printed tables of numbers, the ones that sailors used to find their way.",
+   "pause": 0.5
+  },
+  {
+   "id": "b2",
+   "text": "So he designed a huge brass machine, called the Difference Engine, to make those tables without human errors. He never finished it. Money ran out, and the parts were very hard to make.",
+   "pause": 0.5
+  },
+  {
+   "id": "b3",
+   "text": "But Babbage had a bigger idea. In eighteen thirty-seven, he described the Analytical Engine. It would have a part for storing numbers, a part for doing the arithmetic, and it would read its instructions from punched cards, like the loom.",
+   "pause": 0.5
+  },
+  {
+   "id": "b4",
+   "text": "Store. Calculate. Follow cards. That is almost exactly the plan of a modern computer, a hundred years before anyone built one. He drew it in detail, but the machine was never completed in his lifetime.",
+   "pause": 0.55
+  },
+  {
+   "id": "b5",
+   "text": "A young mathematician named Ada Lovelace studied the plan. In eighteen forty-three, she published notes that included a step-by-step method for the machine to work out a list of special numbers. Many people call it the first computer program.",
+   "pause": 0.5
+  },
+  {
+   "id": "b6",
+   "text": "She also saw something deeper. If a machine can work with numbers, she wrote, it might work with anything that can be turned into numbers, even music. That is just what your phone does today.",
+   "pause": 0.5
+  },
+  {
+   "id": "b7",
+   "text": "So if someone asks who invented the computer, one fair answer is that Babbage and Lovelace invented the plan. But a plan is not a machine. And in the nineteenth century, nobody had the parts to build it.",
+   "pause": 1.0
+  },
+  {
+   "id": "c1",
+   "text": "Meanwhile, a real problem was growing in the United States. Every ten years, the government counts everyone. The count of eighteen eighty took about seven years to finish by hand.",
+   "pause": 0.5
+  },
+  {
+   "id": "c2",
+   "text": "An engineer named Herman Hollerith had a solution. He put each person's answers on a card, as holes at certain places. A machine passed the cards through, and every hole closed a small electric circuit and moved a counter.",
+   "pause": 0.5
+  },
+  {
+   "id": "c3",
+   "text": "The machines counted cards much faster than people counted paper. For the census of eighteen ninety, the first totals were ready in weeks instead of years.",
+   "pause": 0.5
+  },
+  {
+   "id": "c3b",
+   "text": "Here is how a card works. Imagine a card with a row of places. A hole in the first place means a person lives in a city. No hole means a village. A hole in the second place means the person is a child.",
+   "pause": 0.5
+  },
+  {
+   "id": "c3c",
+   "text": "When the card goes through, each hole lets a pin touch a little cup of liquid metal, and that completes a circuit. The machine adds one to the matching counter. Thousands of cards later, the dials show the totals.",
+   "pause": 0.5
+  },
+  {
+   "id": "c4",
+   "text": "So punched cards now meant two things: a loom's pattern, and a person's data. Electricity had joined the story. And the same idea, data in holes, could do many jobs.",
+   "pause": 0.9
+  },
+  {
+   "id": "t1",
+   "text": "Let us jump ahead to the nineteen thirties. A young British mathematician, Alan Turing, asked a strange question. What can a machine with simple rules work out, and what can it never work out?",
+   "pause": 0.5
+  },
+  {
+   "id": "t2",
+   "text": "In nineteen thirty-six, he described an imaginary machine that reads symbols on a long paper tape, one square at a time, and follows a small table of rules. It is very simple. Yet he showed that one such machine, given the right rules, can do the job of any other.",
+   "pause": 0.5
+  },
+  {
+   "id": "t3",
+   "text": "That is the idea of a general-purpose computer: one machine, many jobs, chosen by instructions. Every computer you will ever use is a cousin of that thought.",
+   "pause": 0.5
+  },
+  {
+   "id": "t4",
+   "text": "At about the same time, in Berlin, an engineer named Konrad Zuse was building real machines, the first of them in his parents' living room. His machine of nineteen forty-one, called the Z3, is often named the first working programmable, fully automatic digital computer. It used electric switches called relays.",
+   "pause": 0.5
+  },
+  {
+   "id": "t5",
+   "text": "A relay clicks open and shut with a tiny magnet. It works, but it is slow. You can hear a room full of them chatter like rain. To go faster, people needed a switch with no moving parts.",
+   "pause": 0.9
+  },
+  {
+   "id": "e1",
+   "text": "The Second World War pushed things forward fast. Armies needed firing tables for guns, and both sides needed to read each other's secret messages.",
+   "pause": 0.5
+  },
+  {
+   "id": "e2",
+   "text": "In Britain, at a secret place called Bletchley Park, engineers built a machine named Colossus in nineteen forty-three and forty-four. It used electronic valves, also called vacuum tubes, to help read coded messages. It was kept secret for about thirty years.",
+   "pause": 0.5
+  },
+  {
+   "id": "e3",
+   "text": "In the United States, a team at a university in Pennsylvania built ENIAC. It was finished in nineteen forty-five and shown to the public in nineteen forty-six. It was made to work out the paths of shells.",
+   "pause": 0.5
+  },
+  {
+   "id": "e4",
+   "text": "ENIAC was enormous. It had about eighteen thousand vacuum tubes and weighed around thirty tons. It filled a whole room. And it could do about five thousand additions in one second.",
+   "pause": 0.55
+  },
+  {
+   "id": "e5",
+   "text": "Five thousand a second was far faster than any machine before it. But to give ENIAC a new job, people had to move cables and set switches by hand. That could take days.",
+   "pause": 0.6
+  },
+  {
+   "id": "e6",
+   "text": "Here is the next problem, and the next answer. What if the instructions were stored inside the machine, in the same memory as the numbers? Then changing the job is just loading new numbers.",
+   "pause": 0.5
+  },
+  {
+   "id": "e7",
+   "text": "This is called the stored-program idea. On the twenty-first of June, nineteen forty-eight, a small machine in Manchester, England, ran the first stored program in history. People nicknamed it the Baby.",
+   "pause": 0.5
+  },
+  {
+   "id": "e8",
+   "text": "From then on, a computer was a machine whose instructions you can load, change, and save, just like any other data. That is the design we still use, more than seventy years later.",
+   "pause": 0.9
+  },
+  {
+   "id": "v1",
+   "text": "But the vacuum tube had problems. A tube is a glass bulb with a glowing hot wire inside. It is big, it uses a lot of power, and it makes heat.",
+   "pause": 0.5
+  },
+  {
+   "id": "v2",
+   "text": "Tubes also burn out, like old light bulbs. With eighteen thousand of them, something was always failing. Engineers spent their days walking between the racks with a box of spare tubes.",
+   "pause": 0.5
+  },
+  {
+   "id": "v3",
+   "text": "The fix came in December nineteen forty-seven, at a laboratory in New Jersey. Three scientists made the first working transistor.",
+   "pause": 0.5
+  },
+  {
+   "id": "v4",
+   "text": "A transistor is a tiny switch with no moving parts and no glowing wire. A small electric signal on one side decides whether a larger current can pass. It is made from a material called a semiconductor.",
+   "pause": 0.5
+  },
+  {
+   "id": "v4b",
+   "text": "Why do computers want switches at all? Because a switch has two states, on and off. A computer is, at the bottom, a very large number of switches, and everything it does is built from patterns of on and off.",
+   "pause": 0.5
+  },
+  {
+   "id": "v5",
+   "text": "Compared to a tube, a transistor is smaller, cooler, uses much less power, and lasts far longer. By the late nineteen fifties, computers were being built with transistors, and they were smaller, cheaper, and more reliable.",
+   "pause": 0.9
+  },
+  {
+   "id": "s1",
+   "text": "Still, there was a new problem. A computer needed thousands of transistors, and each one had to be wired by hand to the others. Every wire was a chance to make a mistake.",
+   "pause": 0.5
+  },
+  {
+   "id": "s2",
+   "text": "The answer came in the late nineteen fifties. Two engineers, Jack Kilby and Robert Noyce, working separately, found a way to build many parts on a single small piece of semiconductor, joined together inside it.",
+   "pause": 0.5
+  },
+  {
+   "id": "s3",
+   "text": "This is the integrated circuit, or chip. Instead of wiring parts one by one, you make the whole circuit at once, like printing a page instead of copying it by hand.",
+   "pause": 0.5
+  },
+  {
+   "id": "s4",
+   "text": "Printing is the key word. Once you can print one circuit, you can print thousands of copies cheaply. Chips made computers small and cheap, and the price kept dropping.",
+   "pause": 0.9
+  },
+  {
+   "id": "u1",
+   "text": "In nineteen seventy-one, engineers took the next big step. They put the whole processing part of a computer, the part that follows instructions, on one single chip. It is called a microprocessor.",
+   "pause": 0.5
+  },
+  {
+   "id": "u2",
+   "text": "That first one, made in nineteen seventy-one, had about twenty-three hundred transistors. It was made for a calculator. But it proved the point: a brain for a machine, the size of your fingernail.",
+   "pause": 0.5
+  },
+  {
+   "id": "u3",
+   "text": "Now a computer did not need a room, or even a cabinet. It needed a chip for thinking, a chip for memory, and a few parts around them.",
+   "pause": 0.9
+  },
+  {
+   "id": "k1",
+   "text": "A man named Gordon Moore, who later helped found a chip company, noticed a pattern. In nineteen sixty-five he wrote that the number of parts on a chip was doubling regularly. Later it settled at about every two years. People call it Moore's law.",
+   "pause": 0.5
+  },
+  {
+   "id": "k2",
+   "text": "It is not a law of nature. It is a trend that engineers kept alive with hard work. Let us test it with real numbers, using the chip from nineteen seventy-one.",
+   "pause": 0.5
+  },
+  {
+   "id": "k3",
+   "text": "Start with twenty-three hundred transistors. Fifty years is twenty-five doublings of two years each. So we multiply twenty-three hundred by two, twenty-five times. In code, that gives about seventy-seven billion.",
+   "pause": 0.5
+  },
+  {
+   "id": "k4",
+   "text": "Real chips today have tens of billions of transistors. The trend has slowed a little, but the match is close. Think about it: the same idea, doubling again and again, turned a fingernail of thousands into a fingernail of billions.",
+   "pause": 0.5
+  },
+  {
+   "id": "k5",
+   "text": "Doubling is more powerful than it feels. Fold a sheet of paper, about a tenth of a millimetre thick, forty-two times, if you could. The thickness would be more than four hundred thousand kilometres. That is farther than the Moon. So the change felt slow for decades, and then felt very fast.",
+   "pause": 0.9
+  },
+  {
+   "id": "w1",
+   "text": "With cheap chips, a new kind of computer appeared: one for a single person. In the nineteen seventies, hobbyists built computers at home from kits. By the late seventies and the nineteen eighties, ready-made personal computers went on sale.",
+   "pause": 0.5
+  },
+  {
+   "id": "w2",
+   "text": "They had a keyboard, a screen, and a few programs. At first they were used for games, letters, and simple accounts. Then came pictures on the screen that you could point at with a mouse, which let people who could not program use computers.",
+   "pause": 0.5
+  },
+  {
+   "id": "w2b",
+   "text": "Notice the same pattern again. Each step made computers cheaper, and cheaper computers meant more people could use them. More people meant more programs, and more programs meant more reasons to buy one.",
+   "pause": 0.5
+  },
+  {
+   "id": "w3",
+   "text": "This was a big change. Before, computers belonged to companies, universities, and governments. Now one sat on a school desk, or a kitchen table.",
+   "pause": 0.9
+  },
+  {
+   "id": "n1",
+   "text": "But a computer alone can only use what is inside it. The next step was to join computers together. In October nineteen sixty-nine, a computer in California sent the first message over an early network called the ARPANET.",
+   "pause": 0.5
+  },
+  {
+   "id": "n2",
+   "text": "The message was meant to be the word login. The system crashed after the first two letters. So the very first message on the network was just L and O. Lo.",
+   "pause": 0.5
+  },
+  {
+   "id": "n3",
+   "text": "Over the next twenty years, more and more networks joined, and they agreed on common rules for talking. Together they became the internet.",
+   "pause": 0.5
+  },
+  {
+   "id": "n4",
+   "text": "Then, around nineteen eighty-nine to nineteen ninety-one, a scientist named Tim Berners-Lee at a research lab in Switzerland invented the World Wide Web: pages that link to each other. The internet is the road. The web is one thing that travels on it.",
+   "pause": 0.5
+  },
+  {
+   "id": "n5",
+   "text": "Remember, these are two different words. You will learn the details in a later level. For now: internet means the network of networks. Web means the linked pages.",
+   "pause": 0.9
+  },
+  {
+   "id": "f1",
+   "text": "One more step. In the two thousands, chips became so small and use so little power that a full computer could fit in your hand, with a touchscreen, cameras, a radio, and a battery that lasts a day.",
+   "pause": 0.5
+  },
+  {
+   "id": "f2",
+   "text": "Touchscreen phones spread quickly after two thousand seven. Today, billions of people carry one. Everything in this lesson is in it: a chip with billions of transistors, stored programs, a network, and a screen.",
+   "pause": 0.5
+  },
+  {
+   "id": "f3",
+   "text": "Let us compare it with ENIAC, with numbers. ENIAC did about five thousand additions a second. A modern phone chip does billions of simple steps in one second. Say three billion, to keep the sum easy.",
+   "pause": 0.5
+  },
+  {
+   "id": "f4",
+   "text": "Three billion divided by five thousand is six hundred thousand. So the phone is hundreds of thousands of times faster. And it weighs about two hundred grams, not thirty tons.",
+   "pause": 0.5
+  },
+  {
+   "id": "f5",
+   "text": "Notice what changed and what did not. The speed, the size, and the price changed enormously. But the plan is the same: input, processing, output, and storage, from the last lesson.",
+   "pause": 0.9
+  },
+  {
+   "id": "g1",
+   "text": "Let us put it all on one line. Thousands of years of counting tools. Sixteen forty-two: gears that add. Eighteen oh four: cards that give instructions.",
+   "pause": 0.5
+  },
+  {
+   "id": "g2",
+   "text": "Eighteen thirty-seven: the plan of a computer. Nineteen thirty-six: the idea of a general machine. Nineteen forty-one to forty-six: the first electronic giants.",
+   "pause": 0.5
+  },
+  {
+   "id": "g3",
+   "text": "Nineteen forty-eight: the stored program. Nineteen forty-seven: the transistor. The late fifties: the chip. Nineteen seventy-one: the microprocessor. Nineteen sixty-nine: the first network. Then personal computers, the web, and the phone.",
+   "pause": 0.9
+  },
+  {
+   "id": "g4",
+   "text": "Each step answered a problem that the step before it left behind. Slow? Use electricity. Too big and hot? Use a transistor. Too much wiring? Print a chip. Too far apart? Join a network.",
+   "pause": 0.9
+  },
+  {
+   "id": "x1",
+   "text": "Here are three common mistakes. Mistake one: thinking one person invented the computer. Many people, in many countries, each added a piece. Even the order of the pieces is argued about.",
+   "pause": 0.5
+  },
+  {
+   "id": "x2",
+   "text": "Mistake two: thinking Babbage built the first computer. He designed it, but never finished it. In nineteen ninety-one, the Science Museum in London built one of his later designs from his drawings, and it worked. So his plans were right.",
+   "pause": 0.5
+  },
+  {
+   "id": "x2b",
+   "text": "Another common mistake is to think that the newest machine replaced the old ideas. It did not. Your phone still uses a stored program, still uses switches, and still follows instructions one step at a time. The old ideas sit inside the new machines.",
+   "pause": 0.5
+  },
+  {
+   "id": "x3",
+   "text": "Mistake three: thinking the internet and the web are the same, or that a computer company invented computers. Companies made computers cheaper and nicer to use. But the ideas came from many people over a long time.",
+   "pause": 0.9
+  },
+  {
+   "id": "q1",
+   "text": "Time for a quiz. I will show a problem, and you say which invention solved it. Pause the video if you want more time.",
+   "pause": 0.6
+  },
+  {
+   "id": "q2",
+   "text": "Question one. Tubes burn out, run hot, and fill a room. What replaced them?",
+   "pause": 0.5
+  },
+  {
+   "id": "q3",
+   "text": "The transistor. A tiny switch, with no glowing wire and no moving parts.",
+   "pause": 0.8
+  },
+  {
+   "id": "q4",
+   "text": "Question two. Each change of job needed rewiring by hand. Which idea fixed that?",
+   "pause": 0.5
+  },
+  {
+   "id": "q5",
+   "text": "The stored program. Instructions live in memory, as data, and are easy to change.",
+   "pause": 0.8
+  },
+  {
+   "id": "q6",
+   "text": "Question three. Thousands of transistors wired one by one is slow and unreliable. What is the fix?",
+   "pause": 0.5
+  },
+  {
+   "id": "q7",
+   "text": "The integrated circuit, or chip. Make the whole circuit together, in one piece.",
+   "pause": 0.8
+  },
+  {
+   "id": "q8",
+   "text": "Question four. Which machine told us to store numbers, calculate, and follow punched cards, but was never finished in its time?",
+   "pause": 0.5
+  },
+  {
+   "id": "q9",
+   "text": "Babbage's Analytical Engine. Did you get them all? Well done either way.",
+   "pause": 0.9
+  },
+  {
+   "id": "z0",
+   "text": "Let us recap, in three points.",
+   "pause": 0.5
+  },
+  {
+   "id": "z1",
+   "text": "One. The computer was not invented by one person. It grew step by step, and each step solved the problem left by the one before.",
+   "pause": 0.5
+  },
+  {
+   "id": "z2",
+   "text": "Two. The big steps were gears, punched cards, the stored program, the transistor, the chip, and the network.",
+   "pause": 0.5
+  },
+  {
+   "id": "z3",
+   "text": "Three. Machines got a huge amount smaller, faster, and cheaper, but the plan of input, processing, output, and storage stayed the same.",
+   "pause": 1.0
+  },
+  {
+   "id": "y1",
+   "text": "Here is one small thing to try. Ask an older person you know about the first computer they ever used or saw. What was it like? How big was it? Tell us in the comments.",
+   "pause": 0.8
+  },
+  {
+   "id": "y2",
+   "text": "In the next lesson, we look around at the many kinds of computers in the world today, from the tiny chip in a watch to the huge machines that fill warehouses. See you there.",
+   "pause": 1.2
+  }
+ ],
+ "chapters": [
+  [
+   "h1",
+   "Who invented the computer?"
+  ],
+  [
+   "p1",
+   "When a computer was a person"
+  ],
+  [
+   "a1",
+   "Notches and beads"
+  ],
+  [
+   "m1",
+   "Gears that add"
+  ],
+  [
+   "j1",
+   "A loom with punched cards"
+  ],
+  [
+   "b1",
+   "Babbage and Lovelace"
+  ],
+  [
+   "c1",
+   "Cards count a nation"
+  ],
+  [
+   "t1",
+   "Turing and the general machine"
+  ],
+  [
+   "e1",
+   "War and the first giants"
+  ],
+  [
+   "v1",
+   "The transistor"
+  ],
+  [
+   "s1",
+   "The chip"
+  ],
+  [
+   "u1",
+   "A computer on one chip"
+  ],
+  [
+   "k1",
+   "Moore's law, with real numbers"
+  ],
+  [
+   "w1",
+   "Computers for everyone"
+  ],
+  [
+   "n1",
+   "Joining computers together"
+  ],
+  [
+   "f1",
+   "The phone in your pocket"
+  ],
+  [
+   "g1",
+   "The whole story on one line"
+  ],
+  [
+   "x1",
+   "Three common mistakes"
+  ],
+  [
+   "q1",
+   "Quiz: which invention?"
+  ],
+  [
+   "z0",
+   "Recap"
+  ]
+ ],
+ "tail": 1.6
+}

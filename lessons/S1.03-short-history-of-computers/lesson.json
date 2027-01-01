@@ -1,0 +1,59 @@
+{
+ "level": 1,
+ "lesson": 3,
+ "format": "short",
+ "title": "The First Computers Were People (Then a 30-Ton Room) #shorts",
+ "description": "Before machines, a computer was a person who did sums for a living. ENIAC, 1946: about 18,000 vacuum tubes, about 30 tons, 5,000 additions a second. A phone chip does billions of steps a second.\n\nLesson 3 of Zero to PhD, a computer course from the very beginning.\n\n#shorts #computerscience #computerhistory #learncomputers",
+ "tags": [
+  "history of computers",
+  "eniac",
+  "first computer",
+  "computer science",
+  "learn computers",
+  "zero to phd"
+ ],
+ "status": "ready",
+ "lines": [
+  {
+   "id": "q1",
+   "text": "The first computers were not machines. They were people.",
+   "pause": 0.5
+  },
+  {
+   "id": "q2",
+   "text": "For hundreds of years, a computer was a person who did sums for a living.",
+   "pause": 0.5
+  },
+  {
+   "id": "q3",
+   "text": "Then, in nineteen forty-six, came ENIAC. Eighteen thousand glowing tubes. About thirty tons. A whole room.",
+   "pause": 0.5
+  },
+  {
+   "id": "q4",
+   "text": "It could do five thousand additions in one second.",
+   "pause": 0.5
+  },
+  {
+   "id": "q5",
+   "text": "Your phone does billions of steps every second. About six hundred thousand times faster.",
+   "pause": 0.5
+  },
+  {
+   "id": "q6",
+   "text": "And it weighs about two hundred grams.",
+   "pause": 0.5
+  },
+  {
+   "id": "q7",
+   "text": "The plan is the same. Only the parts got tiny.",
+   "pause": 0.45
+  },
+  {
+   "id": "q8",
+   "text": "Learn computers from zero, one lesson at a time.",
+   "pause": 0.2
+  }
+ ],
+ "tail": 1.0
+}
