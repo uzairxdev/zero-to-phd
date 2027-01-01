@@ -13,7 +13,7 @@
   "computer course for beginners",
   "zero to phd"
  ],
- "status": "ready",
+ "status": "uploaded",
  "lines": [
   {
    "id": "h1",
@@ -613,5 +613,7 @@
    "Recap"
   ]
  ],
- "tail": 1.6
+ "tail": 1.6,
+ "url": "https://youtu.be/ZUSU1dNP4hg",
+ "published_at": "2027-01-01T10:00:00-05:00"
 }
