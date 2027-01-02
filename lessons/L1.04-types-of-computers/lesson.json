@@ -1,0 +1,656 @@
+{
+ "level": 1,
+ "lesson": 4,
+ "format": "long",
+ "title": "The Tiniest and Biggest Computers on Earth, Explained",
+ "description": "Is a phone a computer? What about a watch, a car, or a whole warehouse of machines? Yes to all of them. Here are the main types of computers, from a chip smaller than your fingernail to a supercomputer that fills a hall, explained from zero.\n\n{chapters}\n\nTry it: count the machines in your home that have a tiny computer inside, and tell us your number in the comments.\n\nZero to PhD, Level 1, Lesson 4. Next lesson: hardware and software, what is the difference?\nA complete computer course, from the very first lesson to research level. The animation is drawn in code and the narrator is an AI voice.\n\n#computerscience #computerbasics #learncomputers",
+ "tags": [
+  "types of computers",
+  "kinds of computers",
+  "what is a supercomputer",
+  "what is a server",
+  "embedded systems for beginners",
+  "computer course for beginners",
+  "zero to phd"
+ ],
+ "status": "ready",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "Is your phone a computer? What about your watch, your car, or the machine that runs a whole website?",
+   "pause": 0.5
+  },
+  {
+   "id": "h2",
+   "text": "Yes, yes, yes, and yes. Today you will see why, and you will meet every main kind of computer, from one smaller than your fingernail to one that fills a hall.",
+   "pause": 0.55
+  },
+  {
+   "id": "h3",
+   "text": "Here is the big idea. All of them follow the same plan you learned in lesson two: input, processing, output, and storage. What changes is the size, the power, and the job.",
+   "pause": 0.55
+  },
+  {
+   "id": "h4",
+   "text": "By the end, you will be able to name the main kinds of computers, say what each one is good at, and sort any new machine you meet into the right group.",
+   "pause": 0.9
+  },
+  {
+   "id": "k1",
+   "text": "Start with a comparison. Think about things that carry people and goods: a scooter, a car, a bus, and a cargo ship.",
+   "pause": 0.5
+  },
+  {
+   "id": "k2",
+   "text": "They are all vehicles. Each one has an engine, a place for the load, and a way to steer. But nobody uses a cargo ship to go to the shop, and nobody uses a scooter to cross an ocean.",
+   "pause": 0.5
+  },
+  {
+   "id": "k3",
+   "text": "Computers are the same. Every kind has the same basic parts, but each is built for a different size of job. The correct word for a kind of computer is a type.",
+   "pause": 0.5
+  },
+  {
+   "id": "k4",
+   "text": "We can sort computers with three questions. How big is it? How much electricity does it use? And what job was it made for?",
+   "pause": 0.5
+  },
+  {
+   "id": "k5",
+   "text": "Keep those three questions in mind. We will ask them of every type in this lesson, and the answers will build a picture, from the smallest kind to the largest.",
+   "pause": 0.9
+  },
+  {
+   "id": "e1",
+   "text": "We begin with the smallest, and the most common. The embedded computer. Embedded means built into something else.",
+   "pause": 0.5
+  },
+  {
+   "id": "e2",
+   "text": "Look around a home. A microwave, a washing machine, a thermostat, a television remote, a doorbell with a camera. Inside each one is a tiny computer that you never see.",
+   "pause": 0.5
+  },
+  {
+   "id": "e3",
+   "text": "A car has them too. A modern car can have dozens of small computers, and some cars have more than a hundred. One watches the engine, one the brakes, one the windows, and one the radio.",
+   "pause": 0.5
+  },
+  {
+   "id": "e4",
+   "text": "The part that does the thinking in these machines is often a microcontroller. A microcontroller is a whole small computer on a single chip. The processor, a little memory, and the connections for input and output are all together.",
+   "pause": 0.5
+  },
+  {
+   "id": "e4b",
+   "text": "You met the microprocessor in lesson three. A microcontroller is its cousin, with the memory and the input and output connections added on the same chip.",
+   "pause": 0.5
+  },
+  {
+   "id": "e5",
+   "text": "A small microcontroller might have only two kilobytes of memory. A kilobyte is about one thousand bytes, and one letter of text takes one byte. So that memory holds about as much text as one page of a book.",
+   "pause": 0.5
+  },
+  {
+   "id": "e6",
+   "text": "Tiny does not mean weak at its own job. It means the chip does one job, all day and all night, using very little electricity. Some run for years on a small battery.",
+   "pause": 0.5
+  },
+  {
+   "id": "e7",
+   "text": "Embedded computers are made in huge numbers. Many billions are made every year, far more than all the phones and laptops put together.",
+   "pause": 0.9
+  },
+  {
+   "id": "f1",
+   "text": "Let us see what one of these computers really does. Take a microwave oven. You press one, three, zero, and then start.",
+   "pause": 0.5
+  },
+  {
+   "id": "f2",
+   "text": "Input first. The keypad tells the computer you want one minute thirty seconds, and a small switch tells it whether the door is closed.",
+   "pause": 0.5
+  },
+  {
+   "id": "f3",
+   "text": "Now processing. The computer turns one minute thirty seconds into ninety seconds. Then it follows a short loop, again and again.",
+   "pause": 0.5
+  },
+  {
+   "id": "f4",
+   "text": "First question: is the door open? If yes, stop. If no, is there time left? If yes, keep the heater on, wait one second, and take one away from the count. If no time is left, switch the heater off and beep.",
+   "pause": 0.5
+  },
+  {
+   "id": "f5",
+   "text": "Then output. The display shows the count: ninety, eighty-nine, eighty-eight, all the way down to zero. The heater switches on, and at the end a speaker beeps.",
+   "pause": 0.5
+  },
+  {
+   "id": "f6",
+   "text": "Storage is small. The computer remembers its program, and the number of seconds left. That is all it needs.",
+   "pause": 0.5
+  },
+  {
+   "id": "f7",
+   "text": "Input, processing, output, and storage. The same plan as any other computer, inside a chip that costs very little.",
+   "pause": 0.9
+  },
+  {
+   "id": "w1",
+   "text": "A step up in size and power are wearables. A smart watch or a fitness band has a small screen, a battery, a few sensors, and a radio to talk to your phone.",
+   "pause": 0.5
+  },
+  {
+   "id": "w2",
+   "text": "Its sensors can feel your movement and, in many watches, your heartbeat. The computer inside counts your steps, and shows the numbers on the screen.",
+   "pause": 0.5
+  },
+  {
+   "id": "w3",
+   "text": "The big challenge for a wearable is the battery. Everything must be small and use very little power, so the watch keeps going as long as possible.",
+   "pause": 0.9
+  },
+  {
+   "id": "p1",
+   "text": "Now the computer you probably hold every day, the smartphone. Yes, it is a computer. A real one.",
+   "pause": 0.5
+  },
+  {
+   "id": "p2",
+   "text": "Look at the plan again. Input: a touch screen, a microphone, a camera, and sensors that feel movement. Processing: a powerful chip. Output: the screen and the speaker. Storage: room for your photos and apps.",
+   "pause": 0.5
+  },
+  {
+   "id": "p3",
+   "text": "A phone also has radios. One talks to the mobile network, one to Wi-Fi, and one to nearby devices by Bluetooth. It even has a receiver that listens to satellites, so it can find out where you are.",
+   "pause": 0.5
+  },
+  {
+   "id": "p4",
+   "text": "All of this fits in your pocket and runs on a battery. So the chip must be fast, but also cool and careful with power. A watt is a measure of how much electricity a machine uses each second, and a phone chip uses only a few watts.",
+   "pause": 0.5
+  },
+  {
+   "id": "p5",
+   "text": "A tablet is the same idea with a bigger screen. Phones and tablets are called mobile devices, because you carry them around.",
+   "pause": 0.5
+  },
+  {
+   "id": "p6",
+   "text": "And here is a surprise. A phone today can do more sums in a second than the fastest supercomputer of nineteen eighty-five.",
+   "pause": 0.9
+  },
+  {
+   "id": "n1",
+   "text": "Let us do a little arithmetic, to feel the scale of memory. Our small microcontroller has two kilobytes. That is about two thousand bytes.",
+   "pause": 0.5
+  },
+  {
+   "id": "n2",
+   "text": "A phone may have eight gigabytes. A gigabyte is a billion bytes, so that is eight billion bytes.",
+   "pause": 0.5
+  },
+  {
+   "id": "n3",
+   "text": "Divide eight billion by two thousand, and you get four million. The phone has about four million times more memory than that tiny chip. And the tiny chip is still enough to run a thermostat.",
+   "pause": 0.9
+  },
+  {
+   "id": "l1",
+   "text": "Next, the personal computer. That means a computer made for one person at a time, at a desk or on a lap.",
+   "pause": 0.5
+  },
+  {
+   "id": "l2",
+   "text": "There are two main shapes. A desktop stays in one place, plugged into the wall, with a separate screen, keyboard, and mouse. A laptop folds everything into one case, with a battery.",
+   "pause": 0.5
+  },
+  {
+   "id": "l3",
+   "text": "Each shape trades one thing for another. A laptop is portable, but everything is packed tight, so it is harder to cool and harder to upgrade. A desktop is bigger, but it has room for stronger parts and more cooling, and it usually costs less for the same speed.",
+   "pause": 0.5
+  },
+  {
+   "id": "l4",
+   "text": "A laptop may use tens of watts. A desktop can use a few hundred watts when it works hard, for example when it plays a big game.",
+   "pause": 0.5
+  },
+  {
+   "id": "l5",
+   "text": "Personal computers are general purpose. That means the same machine can write a letter, edit a video, or run a game, just by changing the program. Remember that phrase. We will use it again.",
+   "pause": 0.9
+  },
+  {
+   "id": "c1",
+   "text": "A game console is a computer made for one main job: playing games. Inside are a processor, a strong graphics chip, storage, and a controller for input.",
+   "pause": 0.5
+  },
+  {
+   "id": "c2",
+   "text": "Every console of one model is built the same way, so game makers know exactly what they are writing for. That is the trade. Less freedom than a desktop, but a steady, known machine.",
+   "pause": 0.5
+  },
+  {
+   "id": "c3",
+   "text": "You could say a console is a computer in a costume. It is the same plan as any other computer, shaped for play.",
+   "pause": 0.9
+  },
+  {
+   "id": "r1",
+   "text": "Between the tiny chip and the laptop, there is a fun middle kind: the single-board computer. It is a complete computer on one small green board, about the size of a credit card.",
+   "pause": 0.5
+  },
+  {
+   "id": "r2",
+   "text": "The processor, the memory, the storage, and the sockets for a screen, a keyboard, and other cables are all on that one board. It is cheap enough that schools and hobby builders use it to learn.",
+   "pause": 0.5
+  },
+  {
+   "id": "r3",
+   "text": "People use it to practise programming, and to build their own gadgets, like a robot that waters a plant, or a weather station for the garden. It can even act as a small server at home. It shows that a full computer no longer needs a big box.",
+   "pause": 0.9
+  },
+  {
+   "id": "t1",
+   "text": "Why are there so many types? Because every computer is a bargain between four things: speed, power use, size, and cost.",
+   "pause": 0.5
+  },
+  {
+   "id": "t2",
+   "text": "You cannot have everything. A very fast chip gets hot and hungry for electricity. A tiny battery cannot feed a hungry chip. A cheap chip cannot be the fastest. So designers choose what matters most for the job.",
+   "pause": 0.5
+  },
+  {
+   "id": "t3",
+   "text": "A microwave wants low cost and small size, and does not care about speed. A phone wants low power and good speed. A supercomputer wants the top speed, and pays for it with size, cost, and electricity.",
+   "pause": 0.5
+  },
+  {
+   "id": "t4",
+   "text": "Try two thought experiments. Put a supercomputer chip in a watch, and the battery is flat in minutes and the watch is too hot to wear. Put a microwave chip to work on the weather forecast, and tomorrow's forecast arrives long after tomorrow.",
+   "pause": 0.9
+  },
+  {
+   "id": "s1",
+   "text": "So far, every computer we met was used by one person. Now we meet a computer that is used by thousands of people at the same moment. The server.",
+   "pause": 0.5
+  },
+  {
+   "id": "s2",
+   "text": "A server is a computer whose job is to answer requests from other computers, over a network. Think of a restaurant. You are the customer, and you ask for something. The kitchen makes it, and sends it back.",
+   "pause": 0.5
+  },
+  {
+   "id": "s3",
+   "text": "In computing, the one who asks is called the client. The one who answers is the server. Your phone, when you open a web page, is the client.",
+   "pause": 0.5
+  },
+  {
+   "id": "s4",
+   "text": "Your phone sends a request: please send me this page. The server finds the page, and sends it back. It takes a fraction of a second, and the server is doing the same for many other people at once.",
+   "pause": 0.5
+  },
+  {
+   "id": "s5",
+   "text": "Most servers have no screen, no keyboard, and no mouse. Nobody sits at them. They sit in a rack, which is a tall metal frame, and they work all day and all night.",
+   "pause": 0.5
+  },
+  {
+   "id": "s6",
+   "text": "Server parts are built to run without stopping, with spare parts ready in case one fails. But a server can also be a very ordinary computer. What makes it a server is the job, not the shape.",
+   "pause": 0.9
+  },
+  {
+   "id": "s7",
+   "text": "Think of an online shop on a busy day. Thousands of customers click at once. One server cannot cope, so the shop uses many servers, and a program called a load balancer hands each new customer to a server that is not busy.",
+   "pause": 0.9
+  },
+  {
+   "id": "d1",
+   "text": "Now put thousands of servers together, and you get a data center. It is a large building filled with rows of racks, and each rack holds many flat servers, stacked like pizza boxes.",
+   "pause": 0.5
+  },
+  {
+   "id": "d2",
+   "text": "The thinnest standard server is called one U, and it is about four and a half centimetres tall. A common rack has room for forty-two of them, and stands about two metres high.",
+   "pause": 0.5
+  },
+  {
+   "id": "d3",
+   "text": "All these machines use a lot of electricity, and nearly all of it turns into heat. So a data center needs strong cooling, backup power in case the grid fails, and a great many network cables.",
+   "pause": 0.5
+  },
+  {
+   "id": "d4",
+   "text": "You have heard the word cloud. The cloud is not in the sky. It is other people's computers, in a data center, which you use over the internet.",
+   "pause": 0.5
+  },
+  {
+   "id": "d5",
+   "text": "When you watch a video, open a photo from another device, or search the web, a server in a data center is doing the work.",
+   "pause": 0.9
+  },
+  {
+   "id": "m1",
+   "text": "Next is a kind with a long history, the mainframe. A mainframe is a large, very reliable computer, built to handle an enormous number of small jobs at the same time. Those jobs are called transactions.",
+   "pause": 0.5
+  },
+  {
+   "id": "m2",
+   "text": "A transaction is one small, exact piece of business. Moving money from one account to another. Booking one seat on one flight. Each one must be recorded correctly, or not at all.",
+   "pause": 0.5
+  },
+  {
+   "id": "m3",
+   "text": "Banks, airlines, and large shops use mainframes for this. The goals are reliability and accuracy. A mainframe can run for years without stopping, and it has many checks built in to catch errors.",
+   "pause": 0.5
+  },
+  {
+   "id": "m4",
+   "text": "A mainframe is not the best at giant calculations. It is the best at keeping huge amounts of records safe and correct, while many people use it at once. A different job, and so a different design.",
+   "pause": 0.9
+  },
+  {
+   "id": "u1",
+   "text": "Now the biggest of all, the supercomputer. Its job is not to answer many small requests. Its job is to solve one enormous problem, as fast as possible.",
+   "pause": 0.5
+  },
+  {
+   "id": "u2",
+   "text": "What kind of problem? Forecasting tomorrow's weather. Simulating how a new medicine fits into a tiny part of a cell. Testing how air flows around a new aeroplane, before anyone builds it. Studying how galaxies form.",
+   "pause": 0.5
+  },
+  {
+   "id": "u3",
+   "text": "How does it work? A supercomputer is not one giant chip. It is thousands of computers, called nodes, joined by a very fast network, all working together on parts of the same problem.",
+   "pause": 0.5
+  },
+  {
+   "id": "u4",
+   "text": "Split a big job into many small pieces. Give one piece to each node. Then gather the answers. It is like a whole school, each child adding up one page of a huge book of numbers.",
+   "pause": 0.5
+  },
+  {
+   "id": "u5",
+   "text": "We measure a supercomputer in flops, which means floating-point operations per second. A floating-point operation is a sum or other step with decimal numbers, like three point one four times two point five.",
+   "pause": 0.5
+  },
+  {
+   "id": "u6",
+   "text": "The prefixes go like this. Giga is one billion. Tera is one thousand billion. Peta is one million billion. And exa is one billion billion.",
+   "pause": 0.5
+  },
+  {
+   "id": "u7",
+   "text": "The fastest supercomputers today have passed one exaflop. The first to do it was in twenty twenty-two.",
+   "pause": 0.5
+  },
+  {
+   "id": "u8",
+   "text": "Such a machine fills a large hall, costs hundreds of millions of dollars, and uses tens of megawatts of electricity. A megawatt is one million watts. A home uses about one or two thousand, so that is the power of many thousands of homes.",
+   "pause": 0.9
+  },
+  {
+   "id": "u8b",
+   "text": "Try another piece of arithmetic. Say a phone uses five watts, and a supercomputer uses twenty million watts. Divide twenty million by five, and you get four million. That supercomputer uses as much power as four million phones.",
+   "pause": 0.9
+  },
+  {
+   "id": "u9",
+   "text": "Let us feel how big one exaflop is. It is one billion billion sums, every second. Now imagine that every person on Earth, about eight billion of us, does one sum every second, without stopping.",
+   "pause": 0.5
+  },
+  {
+   "id": "ua",
+   "text": "Divide one billion billion by eight billion, and you get about one hundred and twenty-five million. That is how many seconds we would need. It is about four years.",
+   "pause": 0.5
+  },
+  {
+   "id": "ub",
+   "text": "So what a supercomputer does in one second, all of humanity together would need four years to do. With no mistakes, and no sleep.",
+   "pause": 0.9
+  },
+  {
+   "id": "uc",
+   "text": "Remember ENIAC, the room full of glowing tubes from lesson three? In one way, nothing changed. The biggest computers are still as big as rooms. But the room that once held eighteen thousand tubes now holds many thousands of nodes, and each node is far faster than all of ENIAC.",
+   "pause": 0.9
+  },
+  {
+   "id": "a1",
+   "text": "Let us put the types side by side, from small to large, using our three questions.",
+   "pause": 0.5
+  },
+  {
+   "id": "a2",
+   "text": "Embedded: as small as a fingernail, a tiny amount of power, one fixed job. Wearables and phones: pocket size, a few watts, many jobs. Laptops and desktops: tens to hundreds of watts, many jobs, one user.",
+   "pause": 0.5
+  },
+  {
+   "id": "a3",
+   "text": "Servers: rack size, running all day, serving many people. Mainframes: several cabinets, built for reliability and records. Supercomputers: a whole hall, tens of megawatts, one giant problem.",
+   "pause": 0.5
+  },
+  {
+   "id": "a4",
+   "text": "The job matters most. Embedded computers do one fixed task. Phones and personal computers do many. Servers, mainframes, and supercomputers each do their chosen job on a huge scale.",
+   "pause": 0.9
+  },
+  {
+   "id": "b1",
+   "text": "Now let us sort a machine we have not met yet: a doorbell with a camera. Ask our three questions.",
+   "pause": 0.5
+  },
+  {
+   "id": "b2",
+   "text": "How big? Small, a box by the door. How much electricity? Very little, from a small battery or a thin wire. What job? One main job: watch the door, and send a video to your phone.",
+   "pause": 0.5
+  },
+  {
+   "id": "b3",
+   "text": "So it is an embedded computer. It sends its video over Wi-Fi to a server, which stores it, and your phone, the client, asks the server to show it. Three types of computer, working on one small task.",
+   "pause": 0.9
+  },
+  {
+   "id": "g1",
+   "text": "There is another useful way to sort computers. Some are general purpose, and some are special purpose.",
+   "pause": 0.5
+  },
+  {
+   "id": "g2",
+   "text": "A general purpose computer can do any job, if you give it the right program. Phones, laptops, and desktops are general purpose. Install a new app, and the machine learns a new trick.",
+   "pause": 0.5
+  },
+  {
+   "id": "g3",
+   "text": "A special purpose computer is built for one job, and its program is fixed inside. The microwave's computer will never browse the web. It was made to cook, and that is all.",
+   "pause": 0.5
+  },
+  {
+   "id": "g4",
+   "text": "And the lines blur. Your phone is also a camera, a map, a music player, and a torch. Computers keep taking over jobs that once needed a machine of their own.",
+   "pause": 0.9
+  },
+  {
+   "id": "x1",
+   "text": "Three common mistakes. Mistake one: a computer is a desktop with a screen. No. The screen and keyboard are only input and output. A computer can be as small as a chip, and most have no screen at all.",
+   "pause": 0.5
+  },
+  {
+   "id": "x2",
+   "text": "Mistake two: a supercomputer is just a very fast laptop. No. It is thousands of computers working together, and it needs special programs that split the job into pieces. An ordinary program, like a web browser, would not run much faster on it.",
+   "pause": 0.5
+  },
+  {
+   "id": "x3",
+   "text": "Mistake three: the cloud is a fluffy thing in the sky. No. It is real machines, in real buildings, using real electricity.",
+   "pause": 0.5
+  },
+  {
+   "id": "x4",
+   "text": "And one bonus mistake: bigger always means faster. A phone today can beat the big machines of forty years ago, and a tiny chip can be perfect for its job, where a giant computer would be useless.",
+   "pause": 0.9
+  },
+  {
+   "id": "q1",
+   "text": "Quiz time. I will describe a job, and you say which type of computer fits best. Pause if you need more time.",
+   "pause": 0.5
+  },
+  {
+   "id": "q2",
+   "text": "Question one. It counts down ninety seconds, and switches a heater on and off. Which type?",
+   "pause": 0.5
+  },
+  {
+   "id": "q3",
+   "text": "An embedded computer. One fixed job, very little power, built into the machine.",
+   "pause": 0.5
+  },
+  {
+   "id": "q4",
+   "text": "Question two. It must send the same web page to thousands of people at the same moment. Which type?",
+   "pause": 0.5
+  },
+  {
+   "id": "q5",
+   "text": "A server. It answers requests from clients, over a network.",
+   "pause": 0.5
+  },
+  {
+   "id": "q6",
+   "text": "Question three. A weather office must simulate the air over a whole continent, as fast as possible. Which type?",
+   "pause": 0.5
+  },
+  {
+   "id": "q7",
+   "text": "A supercomputer. Thousands of nodes, working on one giant problem together.",
+   "pause": 0.5
+  },
+  {
+   "id": "q8",
+   "text": "Question four. An airline must record millions of seat bookings, exactly, without ever stopping. Which type?",
+   "pause": 0.5
+  },
+  {
+   "id": "q9",
+   "text": "A mainframe. Built for reliability, and for huge numbers of transactions. Did you get them all? Well done either way.",
+   "pause": 0.9
+  },
+  {
+   "id": "z0",
+   "text": "Let us recap, in three points.",
+   "pause": 0.5
+  },
+  {
+   "id": "z1",
+   "text": "One. Every computer follows the same plan: input, processing, output, and storage. The types differ in size, power, and job.",
+   "pause": 0.5
+  },
+  {
+   "id": "z2",
+   "text": "Two. The main types, from small to large, are embedded computers, wearables and phones, laptops and desktops, servers, mainframes, and supercomputers.",
+   "pause": 0.5
+  },
+  {
+   "id": "z3",
+   "text": "Three. A general purpose computer can run any program, and a special purpose one has a fixed job. What a computer is depends on its job, not on its shape.",
+   "pause": 1.0
+  },
+  {
+   "id": "y1",
+   "text": "Here is one small thing to try. Walk around your home, and count the machines that have a tiny computer inside. The microwave, the remote, the washing machine, the thermostat. How many can you find? Tell us your number in the comments.",
+   "pause": 0.8
+  },
+  {
+   "id": "y2",
+   "text": "In the next lesson, we split every computer into two halves: the parts you can touch, and the instructions you cannot. Hardware and software. See you there.",
+   "pause": 1.2
+  }
+ ],
+ "chapters": [
+  [
+   "h1",
+   "Is a phone a computer?"
+  ],
+  [
+   "k1",
+   "One plan, many sizes"
+  ],
+  [
+   "e1",
+   "Tiny hidden computers"
+  ],
+  [
+   "f1",
+   "Worked example: a microwave"
+  ],
+  [
+   "w1",
+   "Watches and phones"
+  ],
+  [
+   "n1",
+   "Memory, by the numbers"
+  ],
+  [
+   "l1",
+   "Laptops and desktops"
+  ],
+  [
+   "c1",
+   "Game consoles"
+  ],
+  [
+   "r1",
+   "A computer the size of a card"
+  ],
+  [
+   "t1",
+   "Why so many types?"
+  ],
+  [
+   "s1",
+   "Servers"
+  ],
+  [
+   "d1",
+   "Data centers and the cloud"
+  ],
+  [
+   "m1",
+   "Mainframes"
+  ],
+  [
+   "u1",
+   "Supercomputers"
+  ],
+  [
+   "u9",
+   "Worked example: one exaflop"
+  ],
+  [
+   "a1",
+   "All the types side by side"
+  ],
+  [
+   "b1",
+   "Sorting a new machine"
+  ],
+  [
+   "g1",
+   "General or special purpose?"
+  ],
+  [
+   "x1",
+   "Common mistakes"
+  ],
+  [
+   "q1",
+   "Quiz: which type?"
+  ],
+  [
+   "z0",
+   "Recap"
+  ]
+ ],
+ "tail": 1.6
+}

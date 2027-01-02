@@ -1,0 +1,54 @@
+{
+ "level": 1,
+ "lesson": 4,
+ "format": "short",
+ "title": "8 Billion People vs One Supercomputer #shorts",
+ "description": "One exaflop is a billion billion sums every second. If every person on Earth did one sum a second, it would take about four years to match one second of the fastest supercomputers.\n\nLesson 4 of Zero to PhD, a computer course from the very beginning.\n\n#shorts #computerscience #supercomputer #learncomputers",
+ "tags": [
+  "supercomputer",
+  "exaflop",
+  "types of computers",
+  "computer science",
+  "learn computers",
+  "zero to phd"
+ ],
+ "status": "ready",
+ "lines": [
+  {
+   "id": "q1",
+   "text": "A supercomputer does in one second what all of us together would need four years to do.",
+   "pause": 0.5
+  },
+  {
+   "id": "q2",
+   "text": "Picture every person on Earth, about eight billion of us, each doing one sum every second.",
+   "pause": 0.5
+  },
+  {
+   "id": "q3",
+   "text": "The fastest supercomputers today pass one exaflop. That is a billion billion sums, every single second.",
+   "pause": 0.5
+  },
+  {
+   "id": "q4",
+   "text": "Divide a billion billion by eight billion, and you get about four years.",
+   "pause": 0.5
+  },
+  {
+   "id": "q5",
+   "text": "Yet it is still a computer, with the same plan as the tiny chip inside your microwave.",
+   "pause": 0.5
+  },
+  {
+   "id": "q6",
+   "text": "Input, processing, output, storage. Only the size, the power, and the job are different.",
+   "pause": 0.45
+  },
+  {
+   "id": "q7",
+   "text": "Learn computers from zero, one lesson at a time.",
+   "pause": 0.2
+  }
+ ],
+ "tail": 1.0
+}
